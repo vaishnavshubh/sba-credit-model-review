@@ -14,6 +14,8 @@ from pathlib import Path
 
 import pandas as pd
 
+import charts as CH
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 TBL = ROOT / "outputs" / "tables"
@@ -31,6 +33,14 @@ recal = pd.read_csv(TBL / "recalibration_check.csv")
 rate = pd.read_csv(TBL / "rate_variant.csv")
 leak = pd.read_csv(TBL / "leakage_check.csv")
 curve = pd.read_csv(TBL / "tradeoff_curves.csv")
+vt = pd.read_csv(TBL / "vintage_tracking.csv")
+vs = pd.read_csv(TBL / "vintage_summary.csv")
+psi = pd.read_csv(TBL / "stability_psi.csv")
+losses = pd.read_csv(TBL / "scenario_losses.csv")
+srates = pd.read_csv(TBL / "scenario_rates.csv")
+bench = pd.read_csv(TBL / "bank_benchmark.csv")
+drv = pd.read_csv(TBL / "challenger_drivers.csv")
+coefs = pd.read_csv(TBL / "champion_coefficients.csv")
 esc = lambda s: html.escape(str(s), quote=True)
 
 C, X = "Champion (logistic)", "Challenger (LightGBM)"
@@ -92,9 +102,9 @@ stations_html = "".join(
     f'<a class="st mine" href="#{a}"><i>{i}</i><b>{b}</b><span>{s}</span></a>'
     for i, (a, b, s) in enumerate(stations, 1))
 
-nav = [("summary", "30 seconds"), ("problem", "Problem"), ("how", "How it works"),
-       ("arch", "Architecture"), ("findings", "Findings"), ("stress", "Downturn"),
-       ("leader", "Decision"), ("impact", "Results"), ("learned", "Skills")]
+nav = [("summary", "30 seconds"), ("problem", "Problem"), ("how", "How it works"), ("arch", "Architecture"),
+       ("findings", "Findings"), ("model", "Model results"), ("explain", "Drivers"), ("stress", "Downturn"),
+       ("monitor", "Monitoring"), ("leader", "Decision"), ("impact", "Results"), ("learned", "Skills")]
 nav_html = "".join(f'<a href="#{a}">{b}</a>' for a, b in nav)
 
 phases = [
@@ -158,6 +168,7 @@ why = [
 why_html = "".join(f'<tr><td data-l="Choice"><b>{a}</b></td><td data-l="Reason">{b}</td></tr>' for a, b in why)
 
 perf_rows = ""
+REC = ' <span class="pill dep">recommended</span>'
 for prog in ["7(a)", "504"]:
     for w in ["Development", "Out-of-time", "Recent"]:
         pr = R["programs"][prog]
@@ -165,7 +176,8 @@ for prog in ["7(a)", "504"]:
                       f'<td class="n" data-l="Actual default">{pct(pr["actual_dr"][w], 1)}</td>'
                       f'<td class="n" data-l="Predicted (challenger)">{pct(pr["predicted_dr"][X][w], 1)}</td>'
                       f'<td class="n" data-l="Gini champion">{g(prog, C, w):.2f}</td>'
-                      f'<td class="n" data-l="Gini challenger">{g(prog, X, w):.2f}</td></tr>')
+                      f'<td class="n" data-l="Gini challenger">{g(prog, X, w):.2f}'
+                      f'{REC if (prog, w) == ("7(a)", "Out-of-time") else ""}</td></tr>')
 
 rob = [
     ("Leakage check on every approval-time field",
@@ -190,12 +202,9 @@ rob.append(("Does the stress total depend on how the book is cut?",
 rob_html = "".join(f'<tr><td data-l="Check">{a}</td><td data-l="Result">{b}</td></tr>' for a, b in rob)
 
 feat = [
-    ("Approve 7(a), with conditions", '"Can we use it?"', "Yes, as a ranking and referral tool. It ranks risk where the dollars are; its default rates are not usable until recalibrated."),
-    ("Do not approve 504", '"And 504?"', f"Only {F5['defaults']:,} 504 loans defaulted, most before 2012. On recent loans the score no longer ranks risk."),
     ("Recalibrate, then retrain", '"What has to change?"', "Recalibrate every year on the newest seasoned loans; retrain on post-2010 loans with the interest rate within 12 months."),
     ("Overlay startups", '"What will officers push back on?"', f"The model rates startups as no riskier than established firms; they defaulted at {pct(startup.actual_default_rate, 1)} vs {pct(existing.actual_default_rate, 1)}."),
     ("Limit Express and small loans in a downturn", '"Where would a recession hurt?"', f"Express is {pct(express['book_share'])} of the book but {pct(express['increment_share'])} of the extra stress loss."),
-    ("Monitor with triggers", '"How will we know it broke?"', "Quarterly PSI, Gini and actual/predicted by vintage and segment, each with a threshold that forces a review."),
 ]
 feat_html = "".join(f'<div class="card"><h4>{h}</h4><div class="q">{q}</div><p>{p}</p></div>' for h, q, p in feat)
 
@@ -210,6 +219,38 @@ who = (f'<b>{esc(profile["name"])}</b><a href="{profile["linkedin"]}">LinkedIn</
        f'<a href="{profile["portfolio"]}">Portfolio</a><a href="mailto:{profile["email"]}">{esc(profile["email"])}</a>')
 desc = (f"Case study: an independent, business-lens review of two small-business default models on {total_loans:,} SBA loans, "
         "with out-of-time validation, a leakage check and a Fed 2026 stress scenario.")
+
+# ---------- charts and infographics (site/charts.py) ----------
+dis = pd.read_csv(TBL / "model_disagreements.csv")
+dis = dis[(dis.program == "7(a)") & dis.case.str.startswith("Champion says safe")].iloc[0]
+dis_n, dis_dr, dis_avg = int(dis.loans), dis.actual_default_rate, dis.oot_default_rate
+chart_css, chart_js = CH.CSS, CH.JS
+cost_strip_html = CH.cost_strip(A7["loans"], A7["actual_dr"]["Development"], A7["actual_dr"]["Out-of-time"], A7["predicted_dr"][X]["Out-of-time"])
+window_html = CH.window_split(vs)
+findings_html = CH.findings_list([
+    f"<b>Calibration fails.</b> Trained on years when {pct(A7['actual_dr']['Development'], 1)} of 7(a) loans defaulted, both models predict "
+    f"about {pct(A7['predicted_dr'][X]['Out-of-time'])} on FY2012-2015 loans that defaulted at {pct(A7['actual_dr']['Out-of-time'], 1)}. "
+    f"A two-parameter recalibration brings it to {pct(rc.predicted_after, 1)} against {pct(rc.actual_default_rate, 1)}.",
+    f"<b>H1, partly true.</b> Overall the challenger's Gini is {g('7(a)', X, 'Out-of-time'):.2f} against {g('7(a)', C, 'Out-of-time'):.2f}. "
+    f"But inside the $150K-$350K and $1M+ bands the champion's Gini is {mid.gini_champion:.2f} and {big.gini_champion:.2f}, "
+    f"while the challenger's is {mid.gini_challenger:.2f} and {big.gini_challenger:.2f}. That is where most of the dollars are.",
+    f"<b>H2, true.</b> Both models rate startups as no riskier than established firms, yet startups defaulted at "
+    f"{pct(startup.actual_default_rate, 1)} against {pct(existing.actual_default_rate, 1)}. For 504 the recent-loan Gini is {g('504', X, 'Recent'):.2f}.",
+    f"<b>A trap the review caught.</b> Loan term is revised after a charge-off: {pct(leak_co)} of charged-off 7(a) loans have a whole-year "
+    f"term against {pct(leak_pif)} of paid-off ones. Left in, it made the challenger look near-perfect (AUC 0.96)."])
+vintage_html = CH.vintage_chart(vt)
+calib_html = CH.calibration_rows(A7["predicted_dr"][X]["Out-of-time"], A7["actual_dr"]["Out-of-time"], rc.predicted_after, rc.actual_default_rate)
+segment_html = CH.segment_dumbbell(seg)
+age_html = CH.business_age_rows(seg)
+leak_html = CH.leakage_waffles(leak_co, leak_pif)
+tradeoff_html = CH.tradeoff_chart(curve)
+slider_html = CH.approval_slider(curve)
+drivers_html = CH.drivers(drv, coefs)
+unemp_html = CH.unemployment_path(srates)
+decomp_html = CH.stress_decomp(losses)
+history_html = CH.chargeoff_history(bench)
+monitor_html = CH.monitoring(psi, R, recal)
+verdict_html = CH.verdict(g("7(a)", X, "Out-of-time"), g("504", X, "Recent"))
 
 page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -233,6 +274,7 @@ page = f"""<!DOCTYPE html>
 .fig img{{width:100%;height:auto;display:block}}
 .hi{{color:var(--rush);font-weight:700}}
 .tb p a{{color:var(--gold)}}
+{chart_css}
 </style>
 </head>
 <body>
@@ -289,11 +331,7 @@ page = f"""<!DOCTYPE html>
 
 <section class="sheet band" id="problem"><div class="wrap">
  <div class="shead"><span class="sno">02</span><div><h2>A model is only useful if the business can trust it</h2></div></div>
- <div class="strip">
-  <div><b>{A7['loans']:,}</b><span>7(a) loans, {pct(A7['actual_dr']['Development'], 1)} defaulted in FY2003-2011</span></div>
-  <div><b>{F5['loans']:,}</b><span>504 loans, only {F5['defaults']:,} defaults</span></div>
-  <div><b>{pct(A7['actual_dr']['Out-of-time'], 1)}</b><span>7(a) default rate on FY2012-2015 loans</span></div>
- </div>
+ {cost_strip_html}
  <div class="cols">
   <div>
    <p>Banks use default models to approve, price and reserve for loans. A model that ranks risk well but states the wrong default rate misprices every loan; one that works on average but fails for large loans or startups misleads the officers who use it. In April 2026 the Fed, OCC and FDIC replaced SR 11-7 with new model risk guidance (SR 26-2), which keeps three tests at the core: conceptual soundness, outcomes analysis and ongoing monitoring.</p>
@@ -303,6 +341,8 @@ page = f"""<!DOCTYPE html>
    <p class="why"><b>What the public data can't show:</b> borrower financials, credit scores and collateral values. Both models are therefore far weaker than a bank's would be; the review method is the point.</p>
   </div>
  </div>
+
+ {window_html}
 </div></section>
 
 <section class="sheet band" id="how"><div class="wrap">
@@ -319,53 +359,60 @@ page = f"""<!DOCTYPE html>
 
 <section class="sheet band" id="findings"><div class="wrap">
  <div class="shead"><span class="sno">05</span><div><h2>Findings: it ranks risk, but its numbers are stale</h2></div></div>
- <div class="cols">
-  <div>
-   <h3 style="margin-top:0">What the review showed</h3>
-   <ul>
-    <li><b>Calibration fails.</b> Trained on years when {pct(A7['actual_dr']['Development'], 1)} of 7(a) loans defaulted, both models predict about <span class="hi">{pct(A7['predicted_dr'][X]['Out-of-time'])}</span> on FY2012-2015 loans that defaulted at {pct(A7['actual_dr']['Out-of-time'], 1)}.</li>
-    <li><b>H1, partly.</b> Overall the challenger's Gini is {g('7(a)', X, 'Out-of-time'):.2f} against {g('7(a)', C, 'Out-of-time'):.2f}, and at an 80% approval rate the loss rates are nearly equal ({pct(x80.loss_rate, 2)} vs {pct(c80.loss_rate, 2)}, about ${saved80:.0f}M on ${x80.dollars_approved / 1e9:.0f}B). But inside the $150K-$350K and $1M+ bands the champion's Gini is {mid.gini_champion:.2f} and {big.gini_champion:.2f}; the challenger's is {mid.gini_challenger:.2f} and {big.gini_challenger:.2f}.</li>
-    <li><b>H2, yes.</b> Both models rate startups as no riskier than established firms, but startups defaulted at {pct(startup.actual_default_rate, 1)} against {pct(existing.actual_default_rate, 1)}. For 504 the recent-loan Gini is {g('504', X, 'Recent'):.2f}.</li>
-   </ul>
-  </div>
-  <div>
-   <div class="fig"><img src="figures/vintage_calibration.png" alt="Actual 5-year default rate by approval year against both models' predictions. Actual defaults fall from a 2007 peak of about 28 percent to about 3 to 4 percent after 2011, while both models keep predicting about 10 percent."></div>
-  </div>
+ {findings_html}
+ <div class="cgrid">{vintage_html}<div style="display:grid;gap:20px">{calib_html}{leak_html}</div></div>
+ <div class="cgrid">{segment_html}{age_html}</div>
+</div></section>
+
+<section class="sheet band" id="model"><div class="wrap">
+ <div class="shead"><span class="sno">06</span><div><h2>Model results: the challenger ranks better, and the gap is worth ${saved80:.0f}M at an 80% cut-off</h2></div></div>
+ <div class="kpis" style="margin-bottom:16px">
+  <div><b>{g('7(a)', X, 'Out-of-time'):.2f}</b><span>challenger Gini, FY2012-15 loans (champion {g('7(a)', C, 'Out-of-time'):.2f})</span></div>
+  <div><b>{A7['ks'][X]['Out-of-time']:.2f}</b><span>challenger KS, same loans</span></div>
+  <div><b>{pct(x50.default_rate, 1)}</b><span>default rate approving half (champion {pct(c50.default_rate, 1)})</span></div>
+  <div><b>${saved80:.0f}M</b><span>fewer charge-offs at 80% approval, on ${x80.dollars_approved / 1e9:.0f}B</span></div>
  </div>
- <div class="cols">
-  <div><div class="fig"><img src="figures/segment_gini.png" alt="Gini within each loan-size band and processing method. Above 150 thousand dollars the champion's Gini is near zero while the challenger's stays between 0.11 and 0.24."></div></div>
-  <div><div class="fig"><img src="figures/tradeoff_curve.png" alt="Default rate of approved loans against the share approved. The challenger is better when approving half of loans and about equal above 75 percent."></div></div>
- </div>
+ <div class="cgrid">{tradeoff_html}{slider_html}</div>
  <h3>Performance by window</h3>
  <div class="scroll"><table class="stack"><thead><tr><th>Program</th><th>Window</th><th class="n">Actual default</th><th class="n">Predicted (challenger)</th><th class="n">Gini champion</th><th class="n">Gini challenger</th></tr></thead><tbody>{perf_rows}</tbody></table></div>
+</div></section>
+
+<section class="sheet band" id="explain"><div class="wrap">
+ <div class="shead"><span class="sno">07</span><div><h2>What drives the scores: loan size and product, for both models</h2></div></div>
+ <p>Credit officers will not use a score they cannot explain. The challenger leans most on loan amount and processing method; the champion's odds ratios tell the same story in a form a committee can read. Where the two disagree most, the challenger is right: {dis_n} startup and restaurant loans the champion called safe defaulted at {pct(dis_dr, 1)}, against {pct(dis_avg, 1)} on average.</p>
+ {drivers_html}
+</div></section>
+
+<section class="sheet band" id="stress"><div class="wrap">
+ <div class="shead"><span class="sno">08</span><div><h2>In a downturn: losses concentrate by product and size, not industry</h2></div></div>
+ <div class="kpis" style="margin-bottom:16px">
+  <div><b>{musd(S7['loss_per_1b_baseline'])}</b><span>9-quarter loss per $1B of 7(a), baseline</span></div>
+  <div><b>{musd(S7['loss_per_1b_severely_adverse'])}</b><span>same, Fed 2026 severely adverse</span></div>
+  <div><b>{pct(express['book_share'])} → {pct(express['increment_share'])}</b><span>Express: share of book vs share of extra loss</span></div>
+  <div><b>{musd(S5['loss_per_1b_baseline'])} → {musd(S5['loss_per_1b_severely_adverse'])}</b><span>504 loss per $1B, baseline to severe</span></div>
+ </div>
+ <div class="cgrid">{unemp_html}{history_html}</div>
+ {decomp_html}
+ <p class="note" style="margin-top:12px">Sizing tool, not a regulatory stress test: one macro driver, approved amounts as a stand-in for balances. The three hardest-hit industries ({", ".join(S7['top3_sectors'])}) carry {pct(S7['top3_sector_share_of_increment'])} of the extra loss on {pct(S7['top3_sector_share_of_book'])} of the book, roughly in proportion.</p>
+</div></section>
+
+<section class="sheet band" id="monitor"><div class="wrap">
+ <div class="shead"><span class="sno">09</span><div><h2>Monitoring: both checks would already have triggered a review</h2></div></div>
+ <p>The monitoring plan in the memo was run backwards on the later loans: score and input drift (PSI) against the development years, and actual against predicted default. Both later windows fail, which is why recalibration and a retrain are conditions of approval.</p>
+ {monitor_html}
  <h3>How sure are we? Checks that could have overturned the result</h3>
  <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody>{rob_html}</tbody></table></div>
 </div></section>
 
-<section class="sheet band" id="stress"><div class="wrap">
- <div class="shead"><span class="sno">06</span><div><h2>In a downturn: losses concentrate by product and size, not industry</h2></div></div>
- <div class="cols">
-  <div>
-   <ul>
-    <li>Under the Fed's 2026 severely adverse scenario (unemployment peaks at 10%), 9-quarter losses per $1B of today's 7(a) book rise from <b>{musd(S7['loss_per_1b_baseline'])}</b> to <b>{musd(S7['loss_per_1b_severely_adverse'])}</b>. For 504: {musd(S5['loss_per_1b_baseline'])} to {musd(S5['loss_per_1b_severely_adverse'])}.</li>
-    <li><b>H3, yes, with a twist.</b> Express loans are <span class="hi">{pct(express['book_share'])}</span> of the 7(a) book but {pct(express['increment_share'])} of the extra loss; loans under $150K are {pct(small['book_share'])} of the book and {pct(small['increment_share'])} of it.</li>
-    <li>The three hardest-hit industries ({", ".join(S7['top3_sectors'])}) carry {pct(S7['top3_sector_share_of_increment'])} of the extra loss on {pct(S7['top3_sector_share_of_book'])} of the book: roughly in proportion.</li>
-   </ul>
-   <p class="note">Sizing tool, not a regulatory stress test: one macro driver, approved amounts as a stand-in for balances.</p>
-  </div>
-  <div><div class="fig"><img src="figures/stress_concentration.png" alt="Share of today's 7(a) book against share of extra stress loss. Express and loans under 150 thousand dollars are small slices of the book but each carry about 40 percent of the extra loss."></div></div>
- </div>
- <div class="fig" style="max-width:760px;margin-left:auto;margin-right:auto"><img src="figures/chargeoff_history.png" alt="Quarterly charge-off rates for SBA 7(a), SBA 504 and all banks' business loans since 2003. SBA 7(a) peaks near 11 percent in 2010, far above the bank average."></div>
-</div></section>
-
 <section class="sheet band" id="leader"><div class="wrap">
- <div class="shead"><span class="sno">07</span><div><h2>The decision a credit leader gets</h2></div></div>
+ <div class="shead"><span class="sno">10</span><div><h2>The decision a credit leader gets</h2></div></div>
+ {verdict_html}
  <div class="feat">{feat_html}</div>
- <p class="note" style="margin-top:14px">See the <a href="{REPO}/blob/main/docs/model-review-memo.md">review memo</a>, the <a href="{REPO}/blob/main/docs/methodology.md">methodology</a>, the <a href="{REPO}/blob/main/docs/dashboard-spec.md">dashboard spec</a> and the {dash_link}.</p>
+ <p class="note" style="margin-top:14px">See the <a href="{REPO}/blob/main/docs/model-review-memo.md">review memo</a>, the <a href="{REPO}/blob/main/docs/methodology.md">methodology</a> and the <a href="{REPO}/blob/main/docs/dashboard-spec.md">dashboard spec</a>.</p>
 </div></section>
 
 <section class="sheet band" id="impact"><div class="wrap">
- <div class="shead"><span class="sno">08</span><div><h2>Results: a clear decision, with the evidence behind it</h2></div></div>
+ <div class="shead"><span class="sno">11</span><div><h2>Results: a clear decision, with the evidence behind it</h2></div></div>
  <div class="big">
   <div><b>{total_loans / 1e6:.2f}M</b><span>loans tested, every outcome known</span></div>
   <div><b>5</b><span>conditions and a monitoring plan with triggers</span></div>
@@ -381,7 +428,7 @@ page = f"""<!DOCTYPE html>
 </div></section>
 
 <section class="sheet band" id="learned"><div class="wrap">
- <div class="shead"><span class="sno">09</span><div><h2>What I learned, and the skills this project shows</h2></div></div>
+ <div class="shead"><span class="sno">12</span><div><h2>What I learned, and the skills this project shows</h2></div></div>
  <div class="cols">
   <ul>
    <li><b>A great score is a warning sign.</b> An AUC of 0.96 on public loan data was too good to be true. One field, revised after charge-off, was carrying the answer.</li>
@@ -402,6 +449,7 @@ page = f"""<!DOCTYPE html>
  <div class="contact"><a href="{profile["linkedin"]}">LinkedIn</a><a href="{profile["github"]}">GitHub</a><a href="{profile["portfolio"]}">Portfolio</a><a href="mailto:{profile["email"]}">{esc(profile["email"])}</a></div>
 </div></footer>
 
+{chart_js}
 </body>
 </html>
 """
