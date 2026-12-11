@@ -1,0 +1,35 @@
+program,item,kind,window,psi
+504,Score: Champion (logistic),score,Out-of-time,1.415
+504,Score: Champion (logistic),score,Recent,0.9007
+504,Score: Challenger (LightGBM),score,Out-of-time,1.1021
+504,Score: Challenger (LightGBM),score,Recent,1.2524
+504,business_age,input,Out-of-time,0.8848
+504,business_age,input,Recent,0.7884
+504,business_type,input,Out-of-time,0.0047
+504,business_type,input,Recent,0.0266
+504,sector,input,Out-of-time,0.0382
+504,sector,input,Recent,0.0667
+504,region,input,Out-of-time,0.0118
+504,region,input,Recent,0.0156
+504,size_band,input,Out-of-time,0.0199
+504,size_band,input,Recent,0.0803
+504,term_band,input,Out-of-time,0.0045
+504,term_band,input,Recent,4.7693
+7(a),Score: Champion (logistic),score,Out-of-time,0.2582
+7(a),Score: Champion (logistic),score,Recent,0.3367
+7(a),Score: Challenger (LightGBM),score,Out-of-time,0.266
+7(a),Score: Challenger (LightGBM),score,Recent,0.4309
+7(a),method_group,input,Out-of-time,0.4242
+7(a),method_group,input,Recent,0.3539
+7(a),business_age,input,Out-of-time,0.1454
+7(a),business_age,input,Recent,1.0058
+7(a),business_type,input,Out-of-time,0.0871
+7(a),business_type,input,Recent,0.1822
+7(a),sector,input,Out-of-time,0.0303
+7(a),sector,input,Recent,0.0535
+7(a),region,input,Out-of-time,0.0107
+7(a),region,input,Recent,0.0066
+7(a),size_band,input,Out-of-time,0.165
+7(a),size_band,input,Recent,0.3211
+7(a),term_band,input,Out-of-time,0.0903
+7(a),term_band,input,Recent,0.2023

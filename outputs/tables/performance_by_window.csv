@@ -1,0 +1,13 @@
+program,model,window,loans,actual_default_rate,predicted_default_rate,auc,gini,ks,brier
+504,Champion (logistic),Development,63933,0.0469,0.047,0.704,0.408,0.2995,0.0436
+504,Champion (logistic),Out-of-time,24802,0.0063,0.0189,0.6364,0.2728,0.2331,0.0065
+504,Champion (logistic),Recent,34756,0.0022,0.0234,0.4564,-0.0871,0.1361,0.0029
+504,Challenger (LightGBM),Development,63933,0.0469,0.0471,0.7562,0.5124,0.3908,0.0431
+504,Challenger (LightGBM),Out-of-time,24802,0.0063,0.0315,0.6449,0.2898,0.23,0.0069
+504,Challenger (LightGBM),Recent,34756,0.0022,0.0312,0.5595,0.1191,0.154,0.0031
+7(a),Champion (logistic),Development,572663,0.1493,0.149,0.6931,0.3861,0.2857,0.1196
+7(a),Champion (logistic),Out-of-time,180592,0.0346,0.1113,0.6212,0.2424,0.1684,0.0418
+7(a),Champion (logistic),Recent,294281,0.0374,0.1034,0.6269,0.2538,0.192,0.0436
+7(a),Challenger (LightGBM),Development,572663,0.1493,0.149,0.7459,0.4919,0.3603,0.114
+7(a),Challenger (LightGBM),Out-of-time,180592,0.0346,0.1022,0.6366,0.2732,0.2062,0.0416
+7(a),Challenger (LightGBM),Recent,294281,0.0374,0.0906,0.6516,0.3032,0.2431,0.0417

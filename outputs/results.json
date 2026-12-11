@@ -1,0 +1,493 @@
+{
+  "programs": {
+    "504": {
+      "loans": 123491,
+      "defaults": 3230,
+      "gini": {
+        "Champion (logistic)": {
+          "Development": 0.408,
+          "Out-of-time": 0.2728,
+          "Recent": -0.0871
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.5124,
+          "Out-of-time": 0.2898,
+          "Recent": 0.1191
+        }
+      },
+      "ks": {
+        "Champion (logistic)": {
+          "Development": 0.2995,
+          "Out-of-time": 0.2331,
+          "Recent": 0.1361
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.3908,
+          "Out-of-time": 0.23,
+          "Recent": 0.154
+        }
+      },
+      "actual_dr": {
+        "Development": 0.0469,
+        "Out-of-time": 0.0063,
+        "Recent": 0.0022
+      },
+      "predicted_dr": {
+        "Champion (logistic)": {
+          "Development": 0.047,
+          "Out-of-time": 0.0189,
+          "Recent": 0.0234
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.0471,
+          "Out-of-time": 0.0315,
+          "Recent": 0.0312
+        }
+      },
+      "score_psi": {
+        "Champion (logistic)": {
+          "Out-of-time": 1.415,
+          "Recent": 0.9007
+        },
+        "Challenger (LightGBM)": {
+          "Out-of-time": 1.1021,
+          "Recent": 1.2524
+        }
+      },
+      "at_80pct_approval": {
+        "Champion (logistic)": {
+          "default_rate": 0.0053,
+          "loss_rate": 0.0037
+        },
+        "Challenger (LightGBM)": {
+          "default_rate": 0.0046,
+          "loss_rate": 0.0033
+        }
+      },
+      "approve_all": {
+        "default_rate": 0.0063,
+        "loss_rate": 0.0046
+      }
+    },
+    "7(a)": {
+      "loans": 1047536,
+      "defaults": 102750,
+      "gini": {
+        "Champion (logistic)": {
+          "Development": 0.3861,
+          "Out-of-time": 0.2424,
+          "Recent": 0.2538
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.4919,
+          "Out-of-time": 0.2732,
+          "Recent": 0.3032
+        }
+      },
+      "ks": {
+        "Champion (logistic)": {
+          "Development": 0.2857,
+          "Out-of-time": 0.1684,
+          "Recent": 0.192
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.3603,
+          "Out-of-time": 0.2062,
+          "Recent": 0.2431
+        }
+      },
+      "actual_dr": {
+        "Development": 0.1493,
+        "Out-of-time": 0.0346,
+        "Recent": 0.0374
+      },
+      "predicted_dr": {
+        "Champion (logistic)": {
+          "Development": 0.149,
+          "Out-of-time": 0.1113,
+          "Recent": 0.1034
+        },
+        "Challenger (LightGBM)": {
+          "Development": 0.149,
+          "Out-of-time": 0.1022,
+          "Recent": 0.0906
+        }
+      },
+      "score_psi": {
+        "Champion (logistic)": {
+          "Out-of-time": 0.2582,
+          "Recent": 0.3367
+        },
+        "Challenger (LightGBM)": {
+          "Out-of-time": 0.266,
+          "Recent": 0.4309
+        }
+      },
+      "at_80pct_approval": {
+        "Champion (logistic)": {
+          "default_rate": 0.0291,
+          "loss_rate": 0.0099
+        },
+        "Challenger (LightGBM)": {
+          "default_rate": 0.0296,
+          "loss_rate": 0.0097
+        }
+      },
+      "approve_all": {
+        "default_rate": 0.0346,
+        "loss_rate": 0.0106
+      }
+    }
+  },
+  "scenario": {
+    "lags": {
+      "7(a)": 0,
+      "504": 4
+    },
+    "horizon_quarters": 9,
+    "programs": {
+      "7(a)": {
+        "loss_per_1b_baseline": 24560549.82114086,
+        "loss_per_1b_severely_adverse": 39008090.12609656,
+        "total_by_cut": {
+          "method_group": {
+            "baseline": 24560549.82114086,
+            "severely_adverse": 39008090.12609656
+          },
+          "sector": {
+            "baseline": 24980248.456821367,
+            "severely_adverse": 74589099.02464856
+          },
+          "size_group": {
+            "baseline": 20236334.76976249,
+            "severely_adverse": 28270367.343553558
+          }
+        },
+        "top3_sectors": [
+          "Retail trade",
+          "Construction",
+          "Accommodation & food"
+        ],
+        "top3_sector_share_of_increment": 0.42151520848046187,
+        "top3_sector_share_of_book": 0.4048057768722887,
+        "by_dimension": {
+          "method_group": [
+            {
+              "segment": "Express",
+              "book_share": 0.0577,
+              "increment_share": 0.3869,
+              "stress_multiple": 3.9793
+            },
+            {
+              "segment": "Other 7(a)",
+              "book_share": 0.0207,
+              "increment_share": 0.0247,
+              "stress_multiple": 1.6331
+            },
+            {
+              "segment": "Preferred lender",
+              "book_share": 0.8072,
+              "increment_share": 0.5492,
+              "stress_multiple": 1.4008
+            },
+            {
+              "segment": "Small loan / mission",
+              "book_share": 0.0043,
+              "increment_share": -0.0044,
+              "stress_multiple": 0.2134
+            },
+            {
+              "segment": "Standard",
+              "book_share": 0.1101,
+              "increment_share": 0.0436,
+              "stress_multiple": 1.2812
+            }
+          ],
+          "sector": [
+            {
+              "segment": "Accommodation & food",
+              "book_share": 0.1825,
+              "increment_share": 0.1353,
+              "stress_multiple": 2.2286
+            },
+            {
+              "segment": "Admin & support services",
+              "book_share": 0.0361,
+              "increment_share": 0.0466,
+              "stress_multiple": 3.334
+            },
+            {
+              "segment": "Agriculture",
+              "book_share": 0.0151,
+              "increment_share": 0.0028,
+              "stress_multiple": 1.5502
+            },
+            {
+              "segment": "Arts & recreation",
+              "book_share": 0.0364,
+              "increment_share": 0.033,
+              "stress_multiple": 2.7047
+            },
+            {
+              "segment": "Construction",
+              "book_share": 0.0834,
+              "increment_share": 0.1355,
+              "stress_multiple": 4.4911
+            },
+            {
+              "segment": "Education",
+              "book_share": 0.0137,
+              "increment_share": 0.0151,
+              "stress_multiple": 3.2852
+            },
+            {
+              "segment": "Finance & insurance",
+              "book_share": 0.015,
+              "increment_share": 0.0291,
+              "stress_multiple": 6.2534
+            },
+            {
+              "segment": "Health care",
+              "book_share": 0.1163,
+              "increment_share": 0.0411,
+              "stress_multiple": 2.1162
+            },
+            {
+              "segment": "Information",
+              "book_share": 0.0083,
+              "increment_share": 0.0103,
+              "stress_multiple": 2.9461
+            },
+            {
+              "segment": "Manufacturing",
+              "book_share": 0.0801,
+              "increment_share": 0.0637,
+              "stress_multiple": 2.722
+            },
+            {
+              "segment": "Mining & energy",
+              "book_share": 0.0027,
+              "increment_share": 0.0008,
+              "stress_multiple": 1.7718
+            },
+            {
+              "segment": "Other services",
+              "book_share": 0.0885,
+              "increment_share": 0.0881,
+              "stress_multiple": 3.0054
+            },
+            {
+              "segment": "Professional services",
+              "book_share": 0.0749,
+              "increment_share": 0.0891,
+              "stress_multiple": 3.809
+            },
+            {
+              "segment": "Real estate & rental",
+              "book_share": 0.0249,
+              "increment_share": 0.0462,
+              "stress_multiple": 5.5861
+            },
+            {
+              "segment": "Retail trade",
+              "book_share": 0.1389,
+              "increment_share": 0.1507,
+              "stress_multiple": 2.7886
+            },
+            {
+              "segment": "Transportation",
+              "book_share": 0.0305,
+              "increment_share": 0.0465,
+              "stress_multiple": 3.7314
+            },
+            {
+              "segment": "Unknown",
+              "book_share": 0.0015,
+              "increment_share": -0.0002,
+              "stress_multiple": 0.7968
+            },
+            {
+              "segment": "Utilities",
+              "book_share": 0.0011,
+              "increment_share": 0.0013,
+              "stress_multiple": 5.7741
+            },
+            {
+              "segment": "Wholesale trade",
+              "book_share": 0.0487,
+              "increment_share": 0.0652,
+              "stress_multiple": 3.1875
+            }
+          ],
+          "size_group": [
+            {
+              "segment": "$150K-$1M",
+              "book_share": 0.3393,
+              "increment_share": 0.4583,
+              "stress_multiple": 1.4628
+            },
+            {
+              "segment": "$1M and up",
+              "book_share": 0.6239,
+              "increment_share": 0.1264,
+              "stress_multiple": 1.091
+            },
+            {
+              "segment": "Under $150K",
+              "book_share": 0.0368,
+              "increment_share": 0.4153,
+              "stress_multiple": 3.9695
+            }
+          ]
+        },
+        "peak_quarterly_rate_sa": 0.009749338241613139
+      },
+      "504": {
+        "loss_per_1b_baseline": 8234914.295855493,
+        "loss_per_1b_severely_adverse": 23213273.345884975,
+        "total_by_cut": {
+          "sector": {
+            "baseline": 8555345.045989322,
+            "severely_adverse": 21663011.037269633
+          },
+          "size_group": {
+            "baseline": 8234914.295855493,
+            "severely_adverse": 23213273.345884975
+          }
+        },
+        "top3_sectors": [
+          "Accommodation & food",
+          "Retail trade",
+          "Manufacturing"
+        ],
+        "top3_sector_share_of_increment": 0.5499919406324248,
+        "top3_sector_share_of_book": 0.43626987122582583,
+        "by_dimension": {
+          "sector": [
+            {
+              "segment": "Accommodation & food",
+              "book_share": 0.1904,
+              "increment_share": 0.3163,
+              "stress_multiple": 2.3685
+            },
+            {
+              "segment": "Admin & support services",
+              "book_share": 0.0188,
+              "increment_share": 0.0124,
+              "stress_multiple": 2.7415
+            },
+            {
+              "segment": "Arts & recreation",
+              "book_share": 0.0373,
+              "increment_share": 0.0437,
+              "stress_multiple": 2.0185
+            },
+            {
+              "segment": "Construction",
+              "book_share": 0.0648,
+              "increment_share": 0.0855,
+              "stress_multiple": 4.0197
+            },
+            {
+              "segment": "Education",
+              "book_share": 0.0173,
+              "increment_share": 0.0113,
+              "stress_multiple": 2.2646
+            },
+            {
+              "segment": "Finance & insurance",
+              "book_share": 0.0104,
+              "increment_share": 0.013,
+              "stress_multiple": 2.7984
+            },
+            {
+              "segment": "Health care",
+              "book_share": 0.1249,
+              "increment_share": 0.0531,
+              "stress_multiple": 2.083
+            },
+            {
+              "segment": "Manufacturing",
+              "book_share": 0.1307,
+              "increment_share": 0.1051,
+              "stress_multiple": 2.4427
+            },
+            {
+              "segment": "Other services",
+              "book_share": 0.0676,
+              "increment_share": 0.0593,
+              "stress_multiple": 2.4198
+            },
+            {
+              "segment": "Professional services",
+              "book_share": 0.0681,
+              "increment_share": 0.0407,
+              "stress_multiple": 3.4305
+            },
+            {
+              "segment": "Real estate & rental",
+              "book_share": 0.0297,
+              "increment_share": 0.0589,
+              "stress_multiple": 4.2675
+            },
+            {
+              "segment": "Retail trade",
+              "book_share": 0.1152,
+              "increment_share": 0.1287,
+              "stress_multiple": 2.439
+            },
+            {
+              "segment": "Transportation",
+              "book_share": 0.0305,
+              "increment_share": 0.0218,
+              "stress_multiple": 2.8074
+            },
+            {
+              "segment": "Unknown",
+              "book_share": 0.0013,
+              "increment_share": 0.0002,
+              "stress_multiple": 1.2018
+            },
+            {
+              "segment": "Wholesale trade",
+              "book_share": 0.0768,
+              "increment_share": 0.0502,
+              "stress_multiple": 2.9124
+            }
+          ],
+          "size_group": [
+            {
+              "segment": "$150K-$1M",
+              "book_share": 0.3869,
+              "increment_share": 0.2947,
+              "stress_multiple": 2.3925
+            },
+            {
+              "segment": "$1M and up",
+              "book_share": 0.6032,
+              "increment_share": 0.6998,
+              "stress_multiple": 3.1007
+            },
+            {
+              "segment": "Under $150K",
+              "book_share": 0.0099,
+              "increment_share": 0.0055,
+              "stress_multiple": 2.0947
+            }
+          ]
+        },
+        "peak_quarterly_rate_sa": 0.006658992033446537
+      }
+    },
+    "express_mix_7a": {
+      "fy2005_2008": {
+        "express_dollar_share": 0.2353,
+        "express_loan_share": 0.7315
+      },
+      "active_book": {
+        "express_dollar_share": 0.0577,
+        "express_loan_share": 0.3036
+      }
+    }
+  }
+}

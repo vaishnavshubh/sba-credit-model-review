@@ -1,0 +1,4 @@
+model,variant,test_window,test_loans,auc,gini
+"Challenger, FY2010-2013 training",Without rate,FY2014-2015,101331,0.6796,0.3592
+"Challenger, FY2010-2013 training",With rate,FY2014-2015,101331,0.7017,0.4035
+"Challenger, FY2003-2011 training (main)",Without rate,FY2014-2015,101331,0.6369,0.2739

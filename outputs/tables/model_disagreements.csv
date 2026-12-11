@@ -1,0 +1,4 @@
+program,case,loans,actual_default_rate,oot_default_rate,top_method_group,top_sector,top_size_band,top_business_age
+504,"Champion says safe, challenger says risky",3,0.0,0.0063,504 (100%),Accommodation & food (33%),3. $150K-$350K (33%),Existing (2+ yrs) (100%)
+7(a),"Champion says safe, challenger says risky",74,0.0811,0.0346,Preferred lender (72%),Accommodation & food (43%),4. $350K-$1M (51%),Startup (80%)
+7(a),"Champion says risky, challenger says safe",29,0.0345,0.0346,Express (41%),Accommodation & food (38%),2. $50K-$150K (90%),Existing (2+ yrs) (90%)

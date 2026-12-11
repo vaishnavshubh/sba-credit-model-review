@@ -1,0 +1,14 @@
+{
+  "7(a)": {
+    "challenger_trees": 228,
+    "dev_rows": 572663,
+    "dev_holdout_auc_champion": 0.6965338263325145,
+    "dev_holdout_auc_challenger": 0.7306174583004991
+  },
+  "504": {
+    "challenger_trees": 11,
+    "dev_rows": 63933,
+    "dev_holdout_auc_champion": 0.6966454654748722,
+    "dev_holdout_auc_challenger": 0.705460490928097
+  }
+}

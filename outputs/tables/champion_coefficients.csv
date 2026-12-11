@@ -1,0 +1,106 @@
+program,term,coefficient,odds_ratio
+7(a),method_group_Express,0.6519,1.919
+7(a),method_group_Other 7(a),-0.5388,0.583
+7(a),method_group_Preferred lender,-0.4943,0.61
+7(a),method_group_Small loan / mission,-0.4522,0.636
+7(a),method_group_Standard,-0.3159,0.729
+7(a),business_type_CORPORATION,-0.3532,0.702
+7(a),business_type_INDIVIDUAL,-0.1873,0.829
+7(a),business_type_PARTNERSHIP,-0.6192,0.538
+7(a),business_type_infrequent_sklearn,0.0106,1.011
+7(a),business_age_m_Existing (2+ yrs),-0.3117,0.732
+7(a),business_age_m_New (under 2 yrs),-0.2882,0.75
+7(a),business_age_m_Startup,-0.3509,0.704
+7(a),business_age_m_Unknown,-0.1984,0.82
+7(a),sector_Accommodation & food,0.1049,1.111
+7(a),sector_Admin & support services,-0.0947,0.91
+7(a),sector_Agriculture,-0.6373,0.529
+7(a),sector_Arts & recreation,0.058,1.06
+7(a),sector_Construction,0.0501,1.051
+7(a),sector_Education,-0.1936,0.824
+7(a),sector_Finance & insurance,0.1158,1.123
+7(a),sector_Health care,-0.7619,0.467
+7(a),sector_Information,0.0021,1.002
+7(a),sector_Manufacturing,-0.1472,0.863
+7(a),sector_Mining & energy,-0.2228,0.8
+7(a),sector_Other services,-0.0548,0.947
+7(a),sector_Professional services,-0.2087,0.812
+7(a),sector_Real estate & rental,0.3874,1.473
+7(a),sector_Retail trade,0.1303,1.139
+7(a),sector_Transportation,0.1264,1.135
+7(a),sector_Utilities,-0.0475,0.954
+7(a),sector_Wholesale trade,0.2066,1.23
+7(a),sector_infrequent_sklearn,0.0376,1.038
+7(a),region_Midwest,-0.187,0.829
+7(a),region_Northeast,-0.3017,0.74
+7(a),region_South,0.0847,1.088
+7(a),region_Territories,-0.8684,0.42
+7(a),region_West,0.1262,1.135
+7(a),region_infrequent_sklearn,-0.003,0.997
+7(a),size_band_1. Under $50K,0.5114,1.668
+7(a),size_band_2. $50K-$150K,0.494,1.639
+7(a),size_band_3. $150K-$350K,-0.2452,0.783
+7(a),size_band_4. $350K-$1M,-0.6729,0.51
+7(a),size_band_5. $1M and up,-1.2366,0.29
+7(a),guarantee_band_50% or less,-0.6111,0.543
+7(a),guarantee_band_50-75%,0.2514,1.286
+7(a),guarantee_band_75-85%,-0.0235,0.977
+7(a),guarantee_band_Over 85%,-0.766,0.465
+7(a),jobs_band_0,-0.5098,0.601
+7(a),jobs_band_1-2,-0.2362,0.79
+7(a),jobs_band_16+,-0.2608,0.77
+7(a),jobs_band_3-5,-0.0685,0.934
+7(a),jobs_band_6-15,-0.0738,0.929
+7(a),franchise,0.0818,1.085
+7(a),revolver,-0.0096,0.99
+7(a),collateral,-0.0402,0.961
+504,business_type_CORPORATION,-0.078,0.925
+504,business_type_INDIVIDUAL,-0.3046,0.737
+504,business_type_PARTNERSHIP,-0.2176,0.804
+504,business_type_infrequent_sklearn,-0.338,0.713
+504,business_age_m_Existing (2+ yrs),-0.5747,0.563
+504,business_age_m_New (under 2 yrs),-0.2376,0.789
+504,business_age_m_Unknown,-0.0457,0.955
+504,business_age_m_infrequent_sklearn,-0.0802,0.923
+504,sector_Accommodation & food,0.4514,1.571
+504,sector_Admin & support services,-0.6906,0.501
+504,sector_Agriculture,0.0324,1.033
+504,sector_Arts & recreation,0.1021,1.108
+504,sector_Construction,0.4802,1.616
+504,sector_Education,-0.3371,0.714
+504,sector_Finance & insurance,0.5721,1.772
+504,sector_Health care,-0.8043,0.447
+504,sector_Information,0.1269,1.135
+504,sector_Manufacturing,-0.098,0.907
+504,sector_Other services,0.0011,1.001
+504,sector_Professional services,-0.467,0.627
+504,sector_Real estate & rental,0.7529,2.123
+504,sector_Retail trade,0.3254,1.385
+504,sector_Transportation,-0.4726,0.623
+504,sector_Wholesale trade,-0.2242,0.799
+504,sector_infrequent_sklearn,-0.689,0.502
+504,region_Midwest,-0.2843,0.753
+504,region_Northeast,-0.4727,0.623
+504,region_South,0.2058,1.229
+504,region_Territories,-0.0755,0.927
+504,region_West,-0.3114,0.732
+504,size_band_2. $50K-$150K,-0.2669,0.766
+504,size_band_3. $150K-$350K,-0.2856,0.752
+504,size_band_4. $350K-$1M,-0.1602,0.852
+504,size_band_5. $1M and up,0.0659,1.068
+504,size_band_infrequent_sklearn,-0.2913,0.747
+504,term_band_2. 5-10 yrs,-0.3989,0.671
+504,term_band_3. 10-20 yrs,-0.5236,0.592
+504,term_band_infrequent_sklearn,-0.0156,0.985
+504,third_party_band_1.0-1.25x,-0.1758,0.839
+504,third_party_band_1.25-1.5x,0.0384,1.039
+504,third_party_band_Over 1.5x,-0.0849,0.919
+504,third_party_band_Up to 1.0x,-0.4856,0.615
+504,third_party_band_nan,-0.2302,0.794
+504,jobs_band_0,-0.4741,0.622
+504,jobs_band_1-2,-0.0742,0.928
+504,jobs_band_16+,-0.1978,0.821
+504,jobs_band_3-5,-0.0873,0.916
+504,jobs_band_6-15,-0.1047,0.901
+504,franchise,-0.1302,0.878
+504,collateral,-1.2849,0.277

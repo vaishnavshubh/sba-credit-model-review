@@ -1,0 +1,811 @@
+program,dimension,segment,scenario,quarter,unemployment_lagged,quarterly_chargeoff_rate
+7(a),method_group,Express,Baseline,2026-Q1,4.6,0.004853
+7(a),method_group,Express,Baseline,2026-Q2,4.6,0.004853
+7(a),method_group,Express,Baseline,2026-Q3,4.6,0.004853
+7(a),method_group,Express,Baseline,2026-Q4,4.5,0.004701
+7(a),method_group,Express,Baseline,2027-Q1,4.5,0.004701
+7(a),method_group,Express,Baseline,2027-Q2,4.4,0.004554
+7(a),method_group,Express,Baseline,2027-Q3,4.3,0.004411
+7(a),method_group,Express,Baseline,2027-Q4,4.3,0.004411
+7(a),method_group,Express,Baseline,2028-Q1,4.3,0.004411
+7(a),method_group,Express,Severely adverse,2026-Q1,5.9,0.007341
+7(a),method_group,Express,Severely adverse,2026-Q2,7.2,0.011089
+7(a),method_group,Express,Severely adverse,2026-Q3,8.2,0.015211
+7(a),method_group,Express,Severely adverse,2026-Q4,9.0,0.019565
+7(a),method_group,Express,Severely adverse,2027-Q1,9.5,0.022885
+7(a),method_group,Express,Severely adverse,2027-Q2,9.9,0.025931
+7(a),method_group,Express,Severely adverse,2027-Q3,10.0,0.026752
+7(a),method_group,Express,Severely adverse,2027-Q4,9.8,0.025134
+7(a),method_group,Express,Severely adverse,2028-Q1,9.4,0.022179
+7(a),method_group,Other 7(a),Baseline,2026-Q1,4.6,0.004916
+7(a),method_group,Other 7(a),Baseline,2026-Q2,4.6,0.004916
+7(a),method_group,Other 7(a),Baseline,2026-Q3,4.6,0.004916
+7(a),method_group,Other 7(a),Baseline,2026-Q4,4.5,0.004861
+7(a),method_group,Other 7(a),Baseline,2027-Q1,4.5,0.004861
+7(a),method_group,Other 7(a),Baseline,2027-Q2,4.4,0.004805
+7(a),method_group,Other 7(a),Baseline,2027-Q3,4.3,0.004751
+7(a),method_group,Other 7(a),Baseline,2027-Q4,4.3,0.004751
+7(a),method_group,Other 7(a),Baseline,2028-Q1,4.3,0.004751
+7(a),method_group,Other 7(a),Severely adverse,2026-Q1,5.9,0.005704
+7(a),method_group,Other 7(a),Severely adverse,2026-Q2,7.2,0.006617
+7(a),method_group,Other 7(a),Severely adverse,2026-Q3,8.2,0.007417
+7(a),method_group,Other 7(a),Severely adverse,2026-Q4,9.0,0.008126
+7(a),method_group,Other 7(a),Severely adverse,2027-Q1,9.5,0.008602
+7(a),method_group,Other 7(a),Severely adverse,2027-Q2,9.9,0.009003
+7(a),method_group,Other 7(a),Severely adverse,2027-Q3,10.0,0.009106
+7(a),method_group,Other 7(a),Severely adverse,2027-Q4,9.8,0.008901
+7(a),method_group,Other 7(a),Severely adverse,2028-Q1,9.4,0.008505
+7(a),method_group,Preferred lender,Baseline,2026-Q1,4.6,0.004583
+7(a),method_group,Preferred lender,Baseline,2026-Q2,4.6,0.004583
+7(a),method_group,Preferred lender,Baseline,2026-Q3,4.6,0.004583
+7(a),method_group,Preferred lender,Baseline,2026-Q4,4.5,0.004547
+7(a),method_group,Preferred lender,Baseline,2027-Q1,4.5,0.004547
+7(a),method_group,Preferred lender,Baseline,2027-Q2,4.4,0.004511
+7(a),method_group,Preferred lender,Baseline,2027-Q3,4.3,0.004476
+7(a),method_group,Preferred lender,Baseline,2027-Q4,4.3,0.004476
+7(a),method_group,Preferred lender,Baseline,2028-Q1,4.3,0.004476
+7(a),method_group,Preferred lender,Severely adverse,2026-Q1,5.9,0.005077
+7(a),method_group,Preferred lender,Severely adverse,2026-Q2,7.2,0.005624
+7(a),method_group,Preferred lender,Severely adverse,2026-Q3,8.2,0.006084
+7(a),method_group,Preferred lender,Severely adverse,2026-Q4,9.0,0.006479
+7(a),method_group,Preferred lender,Severely adverse,2027-Q1,9.5,0.006739
+7(a),method_group,Preferred lender,Severely adverse,2027-Q2,9.9,0.006954
+7(a),method_group,Preferred lender,Severely adverse,2027-Q3,10.0,0.007009
+7(a),method_group,Preferred lender,Severely adverse,2027-Q4,9.8,0.0069
+7(a),method_group,Preferred lender,Severely adverse,2028-Q1,9.4,0.006686
+7(a),method_group,Small loan / mission,Baseline,2026-Q1,4.6,0.003248
+7(a),method_group,Small loan / mission,Baseline,2026-Q2,4.6,0.003248
+7(a),method_group,Small loan / mission,Baseline,2026-Q3,4.6,0.003248
+7(a),method_group,Small loan / mission,Baseline,2026-Q4,4.5,0.00338
+7(a),method_group,Small loan / mission,Baseline,2027-Q1,4.5,0.00338
+7(a),method_group,Small loan / mission,Baseline,2027-Q2,4.4,0.003517
+7(a),method_group,Small loan / mission,Baseline,2027-Q3,4.3,0.00366
+7(a),method_group,Small loan / mission,Baseline,2027-Q4,4.3,0.00366
+7(a),method_group,Small loan / mission,Baseline,2028-Q1,4.3,0.00366
+7(a),method_group,Small loan / mission,Severely adverse,2026-Q1,5.9,0.001936
+7(a),method_group,Small loan / mission,Severely adverse,2026-Q2,7.2,0.001153
+7(a),method_group,Small loan / mission,Severely adverse,2026-Q3,8.2,0.000774
+7(a),method_group,Small loan / mission,Severely adverse,2026-Q4,9.0,0.000562
+7(a),method_group,Small loan / mission,Severely adverse,2027-Q1,9.5,0.000461
+7(a),method_group,Small loan / mission,Severely adverse,2027-Q2,9.9,0.000393
+7(a),method_group,Small loan / mission,Severely adverse,2027-Q3,10.0,0.000377
+7(a),method_group,Small loan / mission,Severely adverse,2027-Q4,9.8,0.000409
+7(a),method_group,Small loan / mission,Severely adverse,2028-Q1,9.4,0.000479
+7(a),method_group,Standard,Baseline,2026-Q1,4.6,0.004026
+7(a),method_group,Standard,Baseline,2026-Q2,4.6,0.004026
+7(a),method_group,Standard,Baseline,2026-Q3,4.6,0.004026
+7(a),method_group,Standard,Baseline,2026-Q4,4.5,0.004002
+7(a),method_group,Standard,Baseline,2027-Q1,4.5,0.004002
+7(a),method_group,Standard,Baseline,2027-Q2,4.4,0.003979
+7(a),method_group,Standard,Baseline,2027-Q3,4.3,0.003956
+7(a),method_group,Standard,Baseline,2027-Q4,4.3,0.003956
+7(a),method_group,Standard,Baseline,2028-Q1,4.3,0.003956
+7(a),method_group,Standard,Severely adverse,2026-Q1,5.9,0.00434
+7(a),method_group,Standard,Severely adverse,2026-Q2,7.2,0.00468
+7(a),method_group,Standard,Severely adverse,2026-Q3,8.2,0.004958
+7(a),method_group,Standard,Severely adverse,2026-Q4,9.0,0.005193
+7(a),method_group,Standard,Severely adverse,2027-Q1,9.5,0.005346
+7(a),method_group,Standard,Severely adverse,2027-Q2,9.9,0.005471
+7(a),method_group,Standard,Severely adverse,2027-Q3,10.0,0.005502
+7(a),method_group,Standard,Severely adverse,2027-Q4,9.8,0.005439
+7(a),method_group,Standard,Severely adverse,2028-Q1,9.4,0.005315
+7(a),sector,Accommodation & food,Baseline,2026-Q1,4.6,0.005539
+7(a),sector,Accommodation & food,Baseline,2026-Q2,4.6,0.005539
+7(a),sector,Accommodation & food,Baseline,2026-Q3,4.6,0.005539
+7(a),sector,Accommodation & food,Baseline,2026-Q4,4.5,0.005437
+7(a),sector,Accommodation & food,Baseline,2027-Q1,4.5,0.005437
+7(a),sector,Accommodation & food,Baseline,2027-Q2,4.4,0.005336
+7(a),sector,Accommodation & food,Baseline,2027-Q3,4.3,0.005238
+7(a),sector,Accommodation & food,Baseline,2027-Q4,4.3,0.005238
+7(a),sector,Accommodation & food,Baseline,2028-Q1,4.3,0.005238
+7(a),sector,Accommodation & food,Severely adverse,2026-Q1,5.9,0.007058
+7(a),sector,Accommodation & food,Severely adverse,2026-Q2,7.2,0.008988
+7(a),sector,Accommodation & food,Severely adverse,2026-Q3,8.2,0.010822
+7(a),sector,Accommodation & food,Severely adverse,2026-Q4,9.0,0.012552
+7(a),sector,Accommodation & food,Severely adverse,2027-Q1,9.5,0.013768
+7(a),sector,Accommodation & food,Severely adverse,2027-Q2,9.9,0.014825
+7(a),sector,Accommodation & food,Severely adverse,2027-Q3,10.0,0.015101
+7(a),sector,Accommodation & food,Severely adverse,2027-Q4,9.8,0.014554
+7(a),sector,Accommodation & food,Severely adverse,2028-Q1,9.4,0.013516
+7(a),sector,Admin & support services,Baseline,2026-Q1,4.6,0.004703
+7(a),sector,Admin & support services,Baseline,2026-Q2,4.6,0.004703
+7(a),sector,Admin & support services,Baseline,2026-Q3,4.6,0.004703
+7(a),sector,Admin & support services,Baseline,2026-Q4,4.5,0.004574
+7(a),sector,Admin & support services,Baseline,2027-Q1,4.5,0.004574
+7(a),sector,Admin & support services,Baseline,2027-Q2,4.4,0.004449
+7(a),sector,Admin & support services,Baseline,2027-Q3,4.3,0.004327
+7(a),sector,Admin & support services,Baseline,2027-Q4,4.3,0.004327
+7(a),sector,Admin & support services,Baseline,2028-Q1,4.3,0.004327
+7(a),sector,Admin & support services,Severely adverse,2026-Q1,5.9,0.006743
+7(a),sector,Admin & support services,Severely adverse,2026-Q2,7.2,0.00966
+7(a),sector,Admin & support services,Severely adverse,2026-Q3,8.2,0.012726
+7(a),sector,Admin & support services,Severely adverse,2026-Q4,9.0,0.015856
+7(a),sector,Admin & support services,Severely adverse,2027-Q1,9.5,0.018184
+7(a),sector,Admin & support services,Severely adverse,2027-Q2,9.9,0.020286
+7(a),sector,Admin & support services,Severely adverse,2027-Q3,10.0,0.020848
+7(a),sector,Admin & support services,Severely adverse,2027-Q4,9.8,0.019739
+7(a),sector,Admin & support services,Severely adverse,2028-Q1,9.4,0.017693
+7(a),sector,Agriculture,Baseline,2026-Q1,4.6,0.003494
+7(a),sector,Agriculture,Baseline,2026-Q2,4.6,0.003494
+7(a),sector,Agriculture,Baseline,2026-Q3,4.6,0.003494
+7(a),sector,Agriculture,Baseline,2026-Q4,4.5,0.003458
+7(a),sector,Agriculture,Baseline,2027-Q1,4.5,0.003458
+7(a),sector,Agriculture,Baseline,2027-Q2,4.4,0.003423
+7(a),sector,Agriculture,Baseline,2027-Q3,4.3,0.003389
+7(a),sector,Agriculture,Baseline,2027-Q4,4.3,0.003389
+7(a),sector,Agriculture,Baseline,2028-Q1,4.3,0.003389
+7(a),sector,Agriculture,Severely adverse,2026-Q1,5.9,0.003987
+7(a),sector,Agriculture,Severely adverse,2026-Q2,7.2,0.004549
+7(a),sector,Agriculture,Severely adverse,2026-Q3,8.2,0.005035
+7(a),sector,Agriculture,Severely adverse,2026-Q4,9.0,0.00546
+7(a),sector,Agriculture,Severely adverse,2027-Q1,9.5,0.005744
+7(a),sector,Agriculture,Severely adverse,2027-Q2,9.9,0.005982
+7(a),sector,Agriculture,Severely adverse,2027-Q3,10.0,0.006042
+7(a),sector,Agriculture,Severely adverse,2027-Q4,9.8,0.005921
+7(a),sector,Agriculture,Severely adverse,2028-Q1,9.4,0.005686
+7(a),sector,Arts & recreation,Baseline,2026-Q1,4.6,0.004918
+7(a),sector,Arts & recreation,Baseline,2026-Q2,4.6,0.004918
+7(a),sector,Arts & recreation,Baseline,2026-Q3,4.6,0.004918
+7(a),sector,Arts & recreation,Baseline,2026-Q4,4.5,0.004806
+7(a),sector,Arts & recreation,Baseline,2027-Q1,4.5,0.004806
+7(a),sector,Arts & recreation,Baseline,2027-Q2,4.4,0.004696
+7(a),sector,Arts & recreation,Baseline,2027-Q3,4.3,0.00459
+7(a),sector,Arts & recreation,Baseline,2027-Q4,4.3,0.00459
+7(a),sector,Arts & recreation,Baseline,2028-Q1,4.3,0.00459
+7(a),sector,Arts & recreation,Severely adverse,2026-Q1,5.9,0.00663
+7(a),sector,Arts & recreation,Severely adverse,2026-Q2,7.2,0.008933
+7(a),sector,Arts & recreation,Severely adverse,2026-Q3,8.2,0.01123
+7(a),sector,Arts & recreation,Severely adverse,2026-Q4,9.0,0.013481
+7(a),sector,Arts & recreation,Severely adverse,2027-Q1,9.5,0.015108
+7(a),sector,Arts & recreation,Severely adverse,2027-Q2,9.9,0.016547
+7(a),sector,Arts & recreation,Severely adverse,2027-Q3,10.0,0.016927
+7(a),sector,Arts & recreation,Severely adverse,2027-Q4,9.8,0.016175
+7(a),sector,Arts & recreation,Severely adverse,2028-Q1,9.4,0.014768
+7(a),sector,Construction,Baseline,2026-Q1,4.6,0.004065
+7(a),sector,Construction,Baseline,2026-Q2,4.6,0.004065
+7(a),sector,Construction,Baseline,2026-Q3,4.6,0.004065
+7(a),sector,Construction,Baseline,2026-Q4,4.5,0.003928
+7(a),sector,Construction,Baseline,2027-Q1,4.5,0.003928
+7(a),sector,Construction,Baseline,2027-Q2,4.4,0.003795
+7(a),sector,Construction,Baseline,2027-Q3,4.3,0.003667
+7(a),sector,Construction,Baseline,2027-Q4,4.3,0.003667
+7(a),sector,Construction,Baseline,2028-Q1,4.3,0.003667
+7(a),sector,Construction,Severely adverse,2026-Q1,5.9,0.006354
+7(a),sector,Construction,Severely adverse,2026-Q2,7.2,0.009917
+7(a),sector,Construction,Severely adverse,2026-Q3,8.2,0.013949
+7(a),sector,Construction,Severely adverse,2026-Q4,9.0,0.018305
+7(a),sector,Construction,Severely adverse,2027-Q1,9.5,0.021679
+7(a),sector,Construction,Severely adverse,2027-Q2,9.9,0.02481
+7(a),sector,Construction,Severely adverse,2027-Q3,10.0,0.025659
+7(a),sector,Construction,Severely adverse,2027-Q4,9.8,0.023988
+7(a),sector,Construction,Severely adverse,2028-Q1,9.4,0.020959
+7(a),sector,Education,Baseline,2026-Q1,4.6,0.004146
+7(a),sector,Education,Baseline,2026-Q2,4.6,0.004146
+7(a),sector,Education,Baseline,2026-Q3,4.6,0.004146
+7(a),sector,Education,Baseline,2026-Q4,4.5,0.004035
+7(a),sector,Education,Baseline,2027-Q1,4.5,0.004035
+7(a),sector,Education,Baseline,2027-Q2,4.4,0.003926
+7(a),sector,Education,Baseline,2027-Q3,4.3,0.003821
+7(a),sector,Education,Baseline,2027-Q4,4.3,0.003821
+7(a),sector,Education,Baseline,2028-Q1,4.3,0.003821
+7(a),sector,Education,Severely adverse,2026-Q1,5.9,0.00591
+7(a),sector,Education,Severely adverse,2026-Q2,7.2,0.008416
+7(a),sector,Education,Severely adverse,2026-Q3,8.2,0.011039
+7(a),sector,Education,Severely adverse,2026-Q4,9.0,0.013707
+7(a),sector,Education,Severely adverse,2027-Q1,9.5,0.015687
+7(a),sector,Education,Severely adverse,2027-Q2,9.9,0.017472
+7(a),sector,Education,Severely adverse,2027-Q3,10.0,0.017949
+7(a),sector,Education,Severely adverse,2027-Q4,9.8,0.017008
+7(a),sector,Education,Severely adverse,2028-Q1,9.4,0.01527
+7(a),sector,Finance & insurance,Baseline,2026-Q1,4.6,0.00322
+7(a),sector,Finance & insurance,Baseline,2026-Q2,4.6,0.00322
+7(a),sector,Finance & insurance,Baseline,2026-Q3,4.6,0.00322
+7(a),sector,Finance & insurance,Baseline,2026-Q4,4.5,0.003089
+7(a),sector,Finance & insurance,Baseline,2027-Q1,4.5,0.003089
+7(a),sector,Finance & insurance,Baseline,2027-Q2,4.4,0.002963
+7(a),sector,Finance & insurance,Baseline,2027-Q3,4.3,0.002843
+7(a),sector,Finance & insurance,Baseline,2027-Q4,4.3,0.002843
+7(a),sector,Finance & insurance,Baseline,2028-Q1,4.3,0.002843
+7(a),sector,Finance & insurance,Severely adverse,2026-Q1,5.9,0.005526
+7(a),sector,Finance & insurance,Severely adverse,2026-Q2,7.2,0.009465
+7(a),sector,Finance & insurance,Severely adverse,2026-Q3,8.2,0.014294
+7(a),sector,Finance & insurance,Severely adverse,2026-Q4,9.0,0.019844
+7(a),sector,Finance & insurance,Severely adverse,2027-Q1,9.5,0.024333
+7(a),sector,Finance & insurance,Severely adverse,2027-Q2,9.9,0.028625
+7(a),sector,Finance & insurance,Severely adverse,2027-Q3,10.0,0.029808
+7(a),sector,Finance & insurance,Severely adverse,2027-Q4,9.8,0.027488
+7(a),sector,Finance & insurance,Severely adverse,2028-Q1,9.4,0.023362
+7(a),sector,Health care,Baseline,2026-Q1,4.6,0.002895
+7(a),sector,Health care,Baseline,2026-Q2,4.6,0.002895
+7(a),sector,Health care,Baseline,2026-Q3,4.6,0.002895
+7(a),sector,Health care,Baseline,2026-Q4,4.5,0.002845
+7(a),sector,Health care,Baseline,2027-Q1,4.5,0.002845
+7(a),sector,Health care,Baseline,2027-Q2,4.4,0.002797
+7(a),sector,Health care,Baseline,2027-Q3,4.3,0.002749
+7(a),sector,Health care,Baseline,2027-Q4,4.3,0.002749
+7(a),sector,Health care,Baseline,2028-Q1,4.3,0.002749
+7(a),sector,Health care,Severely adverse,2026-Q1,5.9,0.003618
+7(a),sector,Health care,Severely adverse,2026-Q2,7.2,0.004521
+7(a),sector,Health care,Severely adverse,2026-Q3,8.2,0.005366
+7(a),sector,Health care,Severely adverse,2026-Q4,9.0,0.006154
+7(a),sector,Health care,Severely adverse,2027-Q1,9.5,0.006703
+7(a),sector,Health care,Severely adverse,2027-Q2,9.9,0.007177
+7(a),sector,Health care,Severely adverse,2027-Q3,10.0,0.007301
+7(a),sector,Health care,Severely adverse,2027-Q4,9.8,0.007056
+7(a),sector,Health care,Severely adverse,2028-Q1,9.4,0.006589
+7(a),sector,Information,Baseline,2026-Q1,4.6,0.005587
+7(a),sector,Information,Baseline,2026-Q2,4.6,0.005587
+7(a),sector,Information,Baseline,2026-Q3,4.6,0.005587
+7(a),sector,Information,Baseline,2026-Q4,4.5,0.005448
+7(a),sector,Information,Baseline,2027-Q1,4.5,0.005448
+7(a),sector,Information,Baseline,2027-Q2,4.4,0.005313
+7(a),sector,Information,Baseline,2027-Q3,4.3,0.005181
+7(a),sector,Information,Baseline,2027-Q4,4.3,0.005181
+7(a),sector,Information,Baseline,2028-Q1,4.3,0.005181
+7(a),sector,Information,Severely adverse,2026-Q1,5.9,0.007739
+7(a),sector,Information,Severely adverse,2026-Q2,7.2,0.010712
+7(a),sector,Information,Severely adverse,2026-Q3,8.2,0.013745
+7(a),sector,Information,Severely adverse,2026-Q4,9.0,0.016768
+7(a),sector,Information,Severely adverse,2027-Q1,9.5,0.01898
+7(a),sector,Information,Severely adverse,2027-Q2,9.9,0.020954
+7(a),sector,Information,Severely adverse,2027-Q3,10.0,0.021478
+7(a),sector,Information,Severely adverse,2027-Q4,9.8,0.020443
+7(a),sector,Information,Severely adverse,2028-Q1,9.4,0.018516
+7(a),sector,Manufacturing,Baseline,2026-Q1,4.6,0.004332
+7(a),sector,Manufacturing,Baseline,2026-Q2,4.6,0.004332
+7(a),sector,Manufacturing,Baseline,2026-Q3,4.6,0.004332
+7(a),sector,Manufacturing,Baseline,2026-Q4,4.5,0.004233
+7(a),sector,Manufacturing,Baseline,2027-Q1,4.5,0.004233
+7(a),sector,Manufacturing,Baseline,2027-Q2,4.4,0.004137
+7(a),sector,Manufacturing,Baseline,2027-Q3,4.3,0.004043
+7(a),sector,Manufacturing,Baseline,2027-Q4,4.3,0.004043
+7(a),sector,Manufacturing,Baseline,2028-Q1,4.3,0.004043
+7(a),sector,Manufacturing,Severely adverse,2026-Q1,5.9,0.005844
+7(a),sector,Manufacturing,Severely adverse,2026-Q2,7.2,0.00788
+7(a),sector,Manufacturing,Severely adverse,2026-Q3,8.2,0.009911
+7(a),sector,Manufacturing,Severely adverse,2026-Q4,9.0,0.011904
+7(a),sector,Manufacturing,Severely adverse,2027-Q1,9.5,0.013345
+7(a),sector,Manufacturing,Severely adverse,2027-Q2,9.9,0.01462
+7(a),sector,Manufacturing,Severely adverse,2027-Q3,10.0,0.014957
+7(a),sector,Manufacturing,Severely adverse,2027-Q4,9.8,0.01429
+7(a),sector,Manufacturing,Severely adverse,2028-Q1,9.4,0.013043
+7(a),sector,Mining & energy,Baseline,2026-Q1,4.6,0.003472
+7(a),sector,Mining & energy,Baseline,2026-Q2,4.6,0.003472
+7(a),sector,Mining & energy,Baseline,2026-Q3,4.6,0.003472
+7(a),sector,Mining & energy,Baseline,2026-Q4,4.5,0.003426
+7(a),sector,Mining & energy,Baseline,2027-Q1,4.5,0.003426
+7(a),sector,Mining & energy,Baseline,2027-Q2,4.4,0.003381
+7(a),sector,Mining & energy,Baseline,2027-Q3,4.3,0.003337
+7(a),sector,Mining & energy,Baseline,2027-Q4,4.3,0.003337
+7(a),sector,Mining & energy,Baseline,2028-Q1,4.3,0.003337
+7(a),sector,Mining & energy,Severely adverse,2026-Q1,5.9,0.004122
+7(a),sector,Mining & energy,Severely adverse,2026-Q2,7.2,0.004893
+7(a),sector,Mining & energy,Severely adverse,2026-Q3,8.2,0.005582
+7(a),sector,Mining & energy,Severely adverse,2026-Q4,9.0,0.006202
+7(a),sector,Mining & energy,Severely adverse,2027-Q1,9.5,0.006624
+7(a),sector,Mining & energy,Severely adverse,2027-Q2,9.9,0.006982
+7(a),sector,Mining & energy,Severely adverse,2027-Q3,10.0,0.007075
+7(a),sector,Mining & energy,Severely adverse,2027-Q4,9.8,0.006891
+7(a),sector,Mining & energy,Severely adverse,2028-Q1,9.4,0.006538
+7(a),sector,Other services,Baseline,2026-Q1,4.6,0.004423
+7(a),sector,Other services,Baseline,2026-Q2,4.6,0.004423
+7(a),sector,Other services,Baseline,2026-Q3,4.6,0.004423
+7(a),sector,Other services,Baseline,2026-Q4,4.5,0.004312
+7(a),sector,Other services,Baseline,2027-Q1,4.5,0.004312
+7(a),sector,Other services,Baseline,2027-Q2,4.4,0.004205
+7(a),sector,Other services,Baseline,2027-Q3,4.3,0.004099
+7(a),sector,Other services,Baseline,2027-Q4,4.3,0.004099
+7(a),sector,Other services,Baseline,2028-Q1,4.3,0.004099
+7(a),sector,Other services,Severely adverse,2026-Q1,5.9,0.006145
+7(a),sector,Other services,Severely adverse,2026-Q2,7.2,0.008532
+7(a),sector,Other services,Severely adverse,2026-Q3,8.2,0.010975
+7(a),sector,Other services,Severely adverse,2026-Q4,9.0,0.013418
+7(a),sector,Other services,Severely adverse,2027-Q1,9.5,0.015209
+7(a),sector,Other services,Severely adverse,2027-Q2,9.9,0.01681
+7(a),sector,Other services,Severely adverse,2027-Q3,10.0,0.017235
+7(a),sector,Other services,Severely adverse,2027-Q4,9.8,0.016395
+7(a),sector,Other services,Severely adverse,2028-Q1,9.4,0.014833
+7(a),sector,Professional services,Baseline,2026-Q1,4.6,0.003543
+7(a),sector,Professional services,Baseline,2026-Q2,4.6,0.003543
+7(a),sector,Professional services,Baseline,2026-Q3,4.6,0.003543
+7(a),sector,Professional services,Baseline,2026-Q4,4.5,0.003436
+7(a),sector,Professional services,Baseline,2027-Q1,4.5,0.003436
+7(a),sector,Professional services,Baseline,2027-Q2,4.4,0.003333
+7(a),sector,Professional services,Baseline,2027-Q3,4.3,0.003233
+7(a),sector,Professional services,Baseline,2027-Q4,4.3,0.003233
+7(a),sector,Professional services,Baseline,2028-Q1,4.3,0.003233
+7(a),sector,Professional services,Severely adverse,2026-Q1,5.9,0.005263
+7(a),sector,Professional services,Severely adverse,2026-Q2,7.2,0.007812
+7(a),sector,Professional services,Severely adverse,2026-Q3,8.2,0.010576
+7(a),sector,Professional services,Severely adverse,2026-Q4,9.0,0.013468
+7(a),sector,Professional services,Severely adverse,2027-Q1,9.5,0.015658
+7(a),sector,Professional services,Severely adverse,2027-Q2,9.9,0.017659
+7(a),sector,Professional services,Severely adverse,2027-Q3,10.0,0.018197
+7(a),sector,Professional services,Severely adverse,2027-Q4,9.8,0.017136
+7(a),sector,Professional services,Severely adverse,2028-Q1,9.4,0.015193
+7(a),sector,Real estate & rental,Baseline,2026-Q1,4.6,0.003847
+7(a),sector,Real estate & rental,Baseline,2026-Q2,4.6,0.003847
+7(a),sector,Real estate & rental,Baseline,2026-Q3,4.6,0.003847
+7(a),sector,Real estate & rental,Baseline,2026-Q4,4.5,0.003699
+7(a),sector,Real estate & rental,Baseline,2027-Q1,4.5,0.003699
+7(a),sector,Real estate & rental,Baseline,2027-Q2,4.4,0.003556
+7(a),sector,Real estate & rental,Baseline,2027-Q3,4.3,0.003419
+7(a),sector,Real estate & rental,Baseline,2027-Q4,4.3,0.003419
+7(a),sector,Real estate & rental,Baseline,2028-Q1,4.3,0.003419
+7(a),sector,Real estate & rental,Severely adverse,2026-Q1,5.9,0.00641
+7(a),sector,Real estate & rental,Severely adverse,2026-Q2,7.2,0.01066
+7(a),sector,Real estate & rental,Severely adverse,2026-Q3,8.2,0.015737
+7(a),sector,Real estate & rental,Severely adverse,2026-Q4,9.0,0.021454
+7(a),sector,Real estate & rental,Severely adverse,2027-Q1,9.5,0.026013
+7(a),sector,Real estate & rental,Severely adverse,2027-Q2,9.9,0.030326
+7(a),sector,Real estate & rental,Severely adverse,2027-Q3,10.0,0.031508
+7(a),sector,Real estate & rental,Severely adverse,2027-Q4,9.8,0.029187
+7(a),sector,Real estate & rental,Severely adverse,2028-Q1,9.4,0.025031
+7(a),sector,Retail trade,Baseline,2026-Q1,4.6,0.005543
+7(a),sector,Retail trade,Baseline,2026-Q2,4.6,0.005543
+7(a),sector,Retail trade,Baseline,2026-Q3,4.6,0.005543
+7(a),sector,Retail trade,Baseline,2026-Q4,4.5,0.005412
+7(a),sector,Retail trade,Baseline,2027-Q1,4.5,0.005412
+7(a),sector,Retail trade,Baseline,2027-Q2,4.4,0.005285
+7(a),sector,Retail trade,Baseline,2027-Q3,4.3,0.00516
+7(a),sector,Retail trade,Baseline,2027-Q4,4.3,0.00516
+7(a),sector,Retail trade,Baseline,2028-Q1,4.3,0.00516
+7(a),sector,Retail trade,Severely adverse,2026-Q1,5.9,0.007552
+7(a),sector,Retail trade,Severely adverse,2026-Q2,7.2,0.010282
+7(a),sector,Retail trade,Severely adverse,2026-Q3,8.2,0.013028
+7(a),sector,Retail trade,Severely adverse,2026-Q4,9.0,0.015736
+7(a),sector,Retail trade,Severely adverse,2027-Q1,9.5,0.017702
+7(a),sector,Retail trade,Severely adverse,2027-Q2,9.9,0.019447
+7(a),sector,Retail trade,Severely adverse,2027-Q3,10.0,0.019909
+7(a),sector,Retail trade,Severely adverse,2027-Q4,9.8,0.018996
+7(a),sector,Retail trade,Severely adverse,2028-Q1,9.4,0.01729
+7(a),sector,Transportation,Baseline,2026-Q1,4.6,0.005079
+7(a),sector,Transportation,Baseline,2026-Q2,4.6,0.005079
+7(a),sector,Transportation,Baseline,2026-Q3,4.6,0.005079
+7(a),sector,Transportation,Baseline,2026-Q4,4.5,0.004927
+7(a),sector,Transportation,Baseline,2027-Q1,4.5,0.004927
+7(a),sector,Transportation,Baseline,2027-Q2,4.4,0.004779
+7(a),sector,Transportation,Baseline,2027-Q3,4.3,0.004635
+7(a),sector,Transportation,Baseline,2027-Q4,4.3,0.004635
+7(a),sector,Transportation,Baseline,2028-Q1,4.3,0.004635
+7(a),sector,Transportation,Severely adverse,2026-Q1,5.9,0.007541
+7(a),sector,Transportation,Severely adverse,2026-Q2,7.2,0.011184
+7(a),sector,Transportation,Severely adverse,2026-Q3,8.2,0.015128
+7(a),sector,Transportation,Severely adverse,2026-Q4,9.0,0.019243
+7(a),sector,Transportation,Severely adverse,2027-Q1,9.5,0.022353
+7(a),sector,Transportation,Severely adverse,2027-Q2,9.9,0.02519
+7(a),sector,Transportation,Severely adverse,2027-Q3,10.0,0.025952
+7(a),sector,Transportation,Severely adverse,2027-Q4,9.8,0.024449
+7(a),sector,Transportation,Severely adverse,2028-Q1,9.4,0.021694
+7(a),sector,Unknown,Baseline,2026-Q1,4.6,0.00361
+7(a),sector,Unknown,Baseline,2026-Q2,4.6,0.00361
+7(a),sector,Unknown,Baseline,2026-Q3,4.6,0.00361
+7(a),sector,Unknown,Baseline,2026-Q4,4.5,0.00363
+7(a),sector,Unknown,Baseline,2027-Q1,4.5,0.00363
+7(a),sector,Unknown,Baseline,2027-Q2,4.4,0.003649
+7(a),sector,Unknown,Baseline,2027-Q3,4.3,0.003669
+7(a),sector,Unknown,Baseline,2027-Q4,4.3,0.003669
+7(a),sector,Unknown,Baseline,2028-Q1,4.3,0.003669
+7(a),sector,Unknown,Severely adverse,2026-Q1,5.9,0.003366
+7(a),sector,Unknown,Severely adverse,2026-Q2,7.2,0.003137
+7(a),sector,Unknown,Severely adverse,2026-Q3,8.2,0.002973
+7(a),sector,Unknown,Severely adverse,2026-Q4,9.0,0.002847
+7(a),sector,Unknown,Severely adverse,2027-Q1,9.5,0.002771
+7(a),sector,Unknown,Severely adverse,2027-Q2,9.9,0.002712
+7(a),sector,Unknown,Severely adverse,2027-Q3,10.0,0.002697
+7(a),sector,Unknown,Severely adverse,2027-Q4,9.8,0.002726
+7(a),sector,Unknown,Severely adverse,2028-Q1,9.4,0.002786
+7(a),sector,Utilities,Baseline,2026-Q1,4.6,0.00225
+7(a),sector,Utilities,Baseline,2026-Q2,4.6,0.00225
+7(a),sector,Utilities,Baseline,2026-Q3,4.6,0.00225
+7(a),sector,Utilities,Baseline,2026-Q4,4.5,0.002163
+7(a),sector,Utilities,Baseline,2027-Q1,4.5,0.002163
+7(a),sector,Utilities,Baseline,2027-Q2,4.4,0.00208
+7(a),sector,Utilities,Baseline,2027-Q3,4.3,0.002
+7(a),sector,Utilities,Baseline,2027-Q4,4.3,0.002
+7(a),sector,Utilities,Baseline,2028-Q1,4.3,0.002
+7(a),sector,Utilities,Severely adverse,2026-Q1,5.9,0.003747
+7(a),sector,Utilities,Severely adverse,2026-Q2,7.2,0.006235
+7(a),sector,Utilities,Severely adverse,2026-Q3,8.2,0.009215
+7(a),sector,Utilities,Severely adverse,2026-Q4,9.0,0.012583
+7(a),sector,Utilities,Severely adverse,2027-Q1,9.5,0.015278
+7(a),sector,Utilities,Severely adverse,2027-Q2,9.9,0.017837
+7(a),sector,Utilities,Severely adverse,2027-Q3,10.0,0.01854
+7(a),sector,Utilities,Severely adverse,2027-Q4,9.8,0.01716
+7(a),sector,Utilities,Severely adverse,2028-Q1,9.4,0.014697
+7(a),sector,Wholesale trade,Baseline,2026-Q1,4.6,0.00537
+7(a),sector,Wholesale trade,Baseline,2026-Q2,4.6,0.00537
+7(a),sector,Wholesale trade,Baseline,2026-Q3,4.6,0.00537
+7(a),sector,Wholesale trade,Baseline,2026-Q4,4.5,0.005227
+7(a),sector,Wholesale trade,Baseline,2027-Q1,4.5,0.005227
+7(a),sector,Wholesale trade,Baseline,2027-Q2,4.4,0.005089
+7(a),sector,Wholesale trade,Baseline,2027-Q3,4.3,0.004954
+7(a),sector,Wholesale trade,Baseline,2027-Q4,4.3,0.004954
+7(a),sector,Wholesale trade,Baseline,2028-Q1,4.3,0.004954
+7(a),sector,Wholesale trade,Severely adverse,2026-Q1,5.9,0.007612
+7(a),sector,Wholesale trade,Severely adverse,2026-Q2,7.2,0.01078
+7(a),sector,Wholesale trade,Severely adverse,2026-Q3,8.2,0.014077
+7(a),sector,Wholesale trade,Severely adverse,2026-Q4,9.0,0.017414
+7(a),sector,Wholesale trade,Severely adverse,2027-Q1,9.5,0.019882
+7(a),sector,Wholesale trade,Severely adverse,2027-Q2,9.9,0.022101
+7(a),sector,Wholesale trade,Severely adverse,2027-Q3,10.0,0.022693
+7(a),sector,Wholesale trade,Severely adverse,2027-Q4,9.8,0.021525
+7(a),sector,Wholesale trade,Severely adverse,2028-Q1,9.4,0.019363
+7(a),size_group,$150K-$1M,Baseline,2026-Q1,4.6,0.004237
+7(a),size_group,$150K-$1M,Baseline,2026-Q2,4.6,0.004237
+7(a),size_group,$150K-$1M,Baseline,2026-Q3,4.6,0.004237
+7(a),size_group,$150K-$1M,Baseline,2026-Q4,4.5,0.0042
+7(a),size_group,$150K-$1M,Baseline,2027-Q1,4.5,0.0042
+7(a),size_group,$150K-$1M,Baseline,2027-Q2,4.4,0.004163
+7(a),size_group,$150K-$1M,Baseline,2027-Q3,4.3,0.004126
+7(a),size_group,$150K-$1M,Baseline,2027-Q4,4.3,0.004126
+7(a),size_group,$150K-$1M,Baseline,2028-Q1,4.3,0.004126
+7(a),size_group,$150K-$1M,Severely adverse,2026-Q1,5.9,0.004755
+7(a),size_group,$150K-$1M,Severely adverse,2026-Q2,7.2,0.005335
+7(a),size_group,$150K-$1M,Severely adverse,2026-Q3,8.2,0.005828
+7(a),size_group,$150K-$1M,Severely adverse,2026-Q4,9.0,0.006256
+7(a),size_group,$150K-$1M,Severely adverse,2027-Q1,9.5,0.006538
+7(a),size_group,$150K-$1M,Severely adverse,2027-Q2,9.9,0.006774
+7(a),size_group,$150K-$1M,Severely adverse,2027-Q3,10.0,0.006834
+7(a),size_group,$150K-$1M,Severely adverse,2027-Q4,9.8,0.006714
+7(a),size_group,$150K-$1M,Severely adverse,2028-Q1,9.4,0.006481
+7(a),size_group,$1M and up,Baseline,2026-Q1,4.6,0.003581
+7(a),size_group,$1M and up,Baseline,2026-Q2,4.6,0.003581
+7(a),size_group,$1M and up,Baseline,2026-Q3,4.6,0.003581
+7(a),size_group,$1M and up,Baseline,2026-Q4,4.5,0.003573
+7(a),size_group,$1M and up,Baseline,2027-Q1,4.5,0.003573
+7(a),size_group,$1M and up,Baseline,2027-Q2,4.4,0.003566
+7(a),size_group,$1M and up,Baseline,2027-Q3,4.3,0.003559
+7(a),size_group,$1M and up,Baseline,2027-Q4,4.3,0.003559
+7(a),size_group,$1M and up,Baseline,2028-Q1,4.3,0.003559
+7(a),size_group,$1M and up,Severely adverse,2026-Q1,5.9,0.003677
+7(a),size_group,$1M and up,Severely adverse,2026-Q2,7.2,0.003776
+7(a),size_group,$1M and up,Severely adverse,2026-Q3,8.2,0.003854
+7(a),size_group,$1M and up,Severely adverse,2026-Q4,9.0,0.003917
+7(a),size_group,$1M and up,Severely adverse,2027-Q1,9.5,0.003958
+7(a),size_group,$1M and up,Severely adverse,2027-Q2,9.9,0.00399
+7(a),size_group,$1M and up,Severely adverse,2027-Q3,10.0,0.003998
+7(a),size_group,$1M and up,Severely adverse,2027-Q4,9.8,0.003982
+7(a),size_group,$1M and up,Severely adverse,2028-Q1,9.4,0.003949
+7(a),size_group,Under $150K,Baseline,2026-Q1,4.6,0.00459
+7(a),size_group,Under $150K,Baseline,2026-Q2,4.6,0.00459
+7(a),size_group,Under $150K,Baseline,2026-Q3,4.6,0.00459
+7(a),size_group,Under $150K,Baseline,2026-Q4,4.5,0.004447
+7(a),size_group,Under $150K,Baseline,2027-Q1,4.5,0.004447
+7(a),size_group,Under $150K,Baseline,2027-Q2,4.4,0.004308
+7(a),size_group,Under $150K,Baseline,2027-Q3,4.3,0.004173
+7(a),size_group,Under $150K,Baseline,2027-Q4,4.3,0.004173
+7(a),size_group,Under $150K,Baseline,2028-Q1,4.3,0.004173
+7(a),size_group,Under $150K,Severely adverse,2026-Q1,5.9,0.00693
+7(a),size_group,Under $150K,Severely adverse,2026-Q2,7.2,0.010451
+7(a),size_group,Under $150K,Severely adverse,2026-Q3,8.2,0.014317
+7(a),size_group,Under $150K,Severely adverse,2026-Q4,9.0,0.018399
+7(a),size_group,Under $150K,Severely adverse,2027-Q1,9.5,0.021509
+7(a),size_group,Under $150K,Severely adverse,2027-Q2,9.9,0.024363
+7(a),size_group,Under $150K,Severely adverse,2027-Q3,10.0,0.025132
+7(a),size_group,Under $150K,Severely adverse,2027-Q4,9.8,0.023617
+7(a),size_group,Under $150K,Severely adverse,2028-Q1,9.4,0.020849
+504,sector,Accommodation & food,Baseline,2026-Q1,4.133333,0.001898
+504,sector,Accommodation & food,Baseline,2026-Q2,4.2,0.001941
+504,sector,Accommodation & food,Baseline,2026-Q3,4.333333,0.00203
+504,sector,Accommodation & food,Baseline,2026-Q4,4.45,0.002111
+504,sector,Accommodation & food,Baseline,2027-Q1,4.6,0.002221
+504,sector,Accommodation & food,Baseline,2027-Q2,4.6,0.002221
+504,sector,Accommodation & food,Baseline,2027-Q3,4.6,0.002221
+504,sector,Accommodation & food,Baseline,2027-Q4,4.5,0.002147
+504,sector,Accommodation & food,Baseline,2028-Q1,4.5,0.002147
+504,sector,Accommodation & food,Severely adverse,2026-Q1,4.133333,0.001898
+504,sector,Accommodation & food,Severely adverse,2026-Q2,4.2,0.001941
+504,sector,Accommodation & food,Severely adverse,2026-Q3,4.333333,0.00203
+504,sector,Accommodation & food,Severely adverse,2026-Q4,4.45,0.002111
+504,sector,Accommodation & food,Severely adverse,2027-Q1,5.9,0.003437
+504,sector,Accommodation & food,Severely adverse,2027-Q2,7.2,0.005315
+504,sector,Accommodation & food,Severely adverse,2027-Q3,8.2,0.007428
+504,sector,Accommodation & food,Severely adverse,2027-Q4,9.0,0.009703
+504,sector,Accommodation & food,Severely adverse,2028-Q1,9.5,0.011463
+504,sector,Admin & support services,Baseline,2026-Q1,4.133333,0.000629
+504,sector,Admin & support services,Baseline,2026-Q2,4.2,0.000645
+504,sector,Admin & support services,Baseline,2026-Q3,4.333333,0.000678
+504,sector,Admin & support services,Baseline,2026-Q4,4.45,0.000709
+504,sector,Admin & support services,Baseline,2027-Q1,4.6,0.00075
+504,sector,Admin & support services,Baseline,2027-Q2,4.6,0.00075
+504,sector,Admin & support services,Baseline,2027-Q3,4.6,0.00075
+504,sector,Admin & support services,Baseline,2027-Q4,4.5,0.000722
+504,sector,Admin & support services,Baseline,2028-Q1,4.5,0.000722
+504,sector,Admin & support services,Severely adverse,2026-Q1,4.133333,0.000629
+504,sector,Admin & support services,Severely adverse,2026-Q2,4.2,0.000645
+504,sector,Admin & support services,Severely adverse,2026-Q3,4.333333,0.000678
+504,sector,Admin & support services,Severely adverse,2026-Q4,4.45,0.000709
+504,sector,Admin & support services,Severely adverse,2027-Q1,5.9,0.001225
+504,sector,Admin & support services,Severely adverse,2027-Q2,7.2,0.002
+504,sector,Admin & support services,Severely adverse,2027-Q3,8.2,0.002916
+504,sector,Admin & support services,Severely adverse,2027-Q4,9.0,0.00394
+504,sector,Admin & support services,Severely adverse,2028-Q1,9.5,0.004756
+504,sector,Arts & recreation,Baseline,2026-Q1,4.133333,0.001835
+504,sector,Arts & recreation,Baseline,2026-Q2,4.2,0.00187
+504,sector,Arts & recreation,Baseline,2026-Q3,4.333333,0.001942
+504,sector,Arts & recreation,Baseline,2026-Q4,4.45,0.002008
+504,sector,Arts & recreation,Baseline,2027-Q1,4.6,0.002095
+504,sector,Arts & recreation,Baseline,2027-Q2,4.6,0.002095
+504,sector,Arts & recreation,Baseline,2027-Q3,4.6,0.002095
+504,sector,Arts & recreation,Baseline,2027-Q4,4.5,0.002037
+504,sector,Arts & recreation,Baseline,2028-Q1,4.5,0.002037
+504,sector,Arts & recreation,Severely adverse,2026-Q1,4.133333,0.001835
+504,sector,Arts & recreation,Severely adverse,2026-Q2,4.2,0.00187
+504,sector,Arts & recreation,Severely adverse,2026-Q3,4.333333,0.001942
+504,sector,Arts & recreation,Severely adverse,2026-Q4,4.45,0.002008
+504,sector,Arts & recreation,Severely adverse,2027-Q1,5.9,0.003033
+504,sector,Arts & recreation,Severely adverse,2027-Q2,7.2,0.004388
+504,sector,Arts & recreation,Severely adverse,2027-Q3,8.2,0.005828
+504,sector,Arts & recreation,Severely adverse,2027-Q4,9.0,0.007311
+504,sector,Arts & recreation,Severely adverse,2028-Q1,9.5,0.008422
+504,sector,Construction,Baseline,2026-Q1,4.133333,0.000691
+504,sector,Construction,Baseline,2026-Q2,4.2,0.000713
+504,sector,Construction,Baseline,2026-Q3,4.333333,0.000761
+504,sector,Construction,Baseline,2026-Q4,4.45,0.000805
+504,sector,Construction,Baseline,2027-Q1,4.6,0.000866
+504,sector,Construction,Baseline,2027-Q2,4.6,0.000866
+504,sector,Construction,Baseline,2027-Q3,4.6,0.000866
+504,sector,Construction,Baseline,2027-Q4,4.5,0.000825
+504,sector,Construction,Baseline,2028-Q1,4.5,0.000825
+504,sector,Construction,Severely adverse,2026-Q1,4.133333,0.000691
+504,sector,Construction,Severely adverse,2026-Q2,4.2,0.000713
+504,sector,Construction,Severely adverse,2026-Q3,4.333333,0.000761
+504,sector,Construction,Severely adverse,2026-Q4,4.45,0.000805
+504,sector,Construction,Severely adverse,2027-Q1,5.9,0.001629
+504,sector,Construction,Severely adverse,2027-Q2,7.2,0.003062
+504,sector,Construction,Severely adverse,2027-Q3,8.2,0.004971
+504,sector,Construction,Severely adverse,2027-Q4,9.0,0.007318
+504,sector,Construction,Severely adverse,2028-Q1,9.5,0.009315
+504,sector,Education,Baseline,2026-Q1,4.133333,0.000855
+504,sector,Education,Baseline,2026-Q2,4.2,0.000873
+504,sector,Education,Baseline,2026-Q3,4.333333,0.000911
+504,sector,Education,Baseline,2026-Q4,4.45,0.000946
+504,sector,Education,Baseline,2027-Q1,4.6,0.000992
+504,sector,Education,Baseline,2027-Q2,4.6,0.000992
+504,sector,Education,Baseline,2027-Q3,4.6,0.000992
+504,sector,Education,Baseline,2027-Q4,4.5,0.000961
+504,sector,Education,Baseline,2028-Q1,4.5,0.000961
+504,sector,Education,Severely adverse,2026-Q1,4.133333,0.000855
+504,sector,Education,Severely adverse,2026-Q2,4.2,0.000873
+504,sector,Education,Severely adverse,2026-Q3,4.333333,0.000911
+504,sector,Education,Severely adverse,2026-Q4,4.45,0.000946
+504,sector,Education,Severely adverse,2027-Q1,5.9,0.001504
+504,sector,Education,Severely adverse,2027-Q2,7.2,0.002278
+504,sector,Education,Severely adverse,2027-Q3,8.2,0.003135
+504,sector,Education,Severely adverse,2027-Q4,9.0,0.004047
+504,sector,Education,Severely adverse,2028-Q1,9.5,0.004746
+504,sector,Finance & insurance,Baseline,2026-Q1,4.133333,0.001145
+504,sector,Finance & insurance,Baseline,2026-Q2,4.2,0.001175
+504,sector,Finance & insurance,Baseline,2026-Q3,4.333333,0.001237
+504,sector,Finance & insurance,Baseline,2026-Q4,4.45,0.001294
+504,sector,Finance & insurance,Baseline,2027-Q1,4.6,0.001371
+504,sector,Finance & insurance,Baseline,2027-Q2,4.6,0.001371
+504,sector,Finance & insurance,Baseline,2027-Q3,4.6,0.001371
+504,sector,Finance & insurance,Baseline,2027-Q4,4.5,0.001319
+504,sector,Finance & insurance,Baseline,2028-Q1,4.5,0.001319
+504,sector,Finance & insurance,Severely adverse,2026-Q1,4.133333,0.001145
+504,sector,Finance & insurance,Severely adverse,2026-Q2,4.2,0.001175
+504,sector,Finance & insurance,Severely adverse,2026-Q3,4.333333,0.001237
+504,sector,Finance & insurance,Severely adverse,2026-Q4,4.45,0.001294
+504,sector,Finance & insurance,Severely adverse,2027-Q1,5.9,0.00226
+504,sector,Finance & insurance,Severely adverse,2027-Q2,7.2,0.003726
+504,sector,Finance & insurance,Severely adverse,2027-Q3,8.2,0.005469
+504,sector,Finance & insurance,Severely adverse,2027-Q4,9.0,0.00743
+504,sector,Finance & insurance,Severely adverse,2028-Q1,9.5,0.008996
+504,sector,Health care,Baseline,2026-Q1,4.133333,0.000649
+504,sector,Health care,Baseline,2026-Q2,4.2,0.000661
+504,sector,Health care,Baseline,2026-Q3,4.333333,0.000688
+504,sector,Health care,Baseline,2026-Q4,4.45,0.000712
+504,sector,Health care,Baseline,2027-Q1,4.6,0.000744
+504,sector,Health care,Baseline,2027-Q2,4.6,0.000744
+504,sector,Health care,Baseline,2027-Q3,4.6,0.000744
+504,sector,Health care,Baseline,2027-Q4,4.5,0.000722
+504,sector,Health care,Baseline,2028-Q1,4.5,0.000722
+504,sector,Health care,Severely adverse,2026-Q1,4.133333,0.000649
+504,sector,Health care,Severely adverse,2026-Q2,4.2,0.000661
+504,sector,Health care,Severely adverse,2026-Q3,4.333333,0.000688
+504,sector,Health care,Severely adverse,2026-Q4,4.45,0.000712
+504,sector,Health care,Severely adverse,2027-Q1,5.9,0.001088
+504,sector,Health care,Severely adverse,2027-Q2,7.2,0.001592
+504,sector,Health care,Severely adverse,2027-Q3,8.2,0.002133
+504,sector,Health care,Severely adverse,2027-Q4,9.0,0.002695
+504,sector,Health care,Severely adverse,2028-Q1,9.5,0.003119
+504,sector,Manufacturing,Baseline,2026-Q1,4.133333,0.000953
+504,sector,Manufacturing,Baseline,2026-Q2,4.2,0.000975
+504,sector,Manufacturing,Baseline,2026-Q3,4.333333,0.00102
+504,sector,Manufacturing,Baseline,2026-Q4,4.45,0.001062
+504,sector,Manufacturing,Baseline,2027-Q1,4.6,0.001118
+504,sector,Manufacturing,Baseline,2027-Q2,4.6,0.001118
+504,sector,Manufacturing,Baseline,2027-Q3,4.6,0.001118
+504,sector,Manufacturing,Baseline,2027-Q4,4.5,0.001081
+504,sector,Manufacturing,Baseline,2028-Q1,4.5,0.001081
+504,sector,Manufacturing,Severely adverse,2026-Q1,4.133333,0.000953
+504,sector,Manufacturing,Severely adverse,2026-Q2,4.2,0.000975
+504,sector,Manufacturing,Severely adverse,2026-Q3,4.333333,0.00102
+504,sector,Manufacturing,Severely adverse,2026-Q4,4.45,0.001062
+504,sector,Manufacturing,Severely adverse,2027-Q1,5.9,0.001748
+504,sector,Manufacturing,Severely adverse,2027-Q2,7.2,0.00273
+504,sector,Manufacturing,Severely adverse,2027-Q3,8.2,0.003847
+504,sector,Manufacturing,Severely adverse,2027-Q4,9.0,0.005059
+504,sector,Manufacturing,Severely adverse,2028-Q1,9.5,0.006003
+504,sector,Other services,Baseline,2026-Q1,4.133333,0.000943
+504,sector,Other services,Baseline,2026-Q2,4.2,0.000965
+504,sector,Other services,Baseline,2026-Q3,4.333333,0.001009
+504,sector,Other services,Baseline,2026-Q4,4.45,0.00105
+504,sector,Other services,Baseline,2027-Q1,4.6,0.001105
+504,sector,Other services,Baseline,2027-Q2,4.6,0.001105
+504,sector,Other services,Baseline,2027-Q3,4.6,0.001105
+504,sector,Other services,Baseline,2027-Q4,4.5,0.001068
+504,sector,Other services,Baseline,2028-Q1,4.5,0.001068
+504,sector,Other services,Severely adverse,2026-Q1,4.133333,0.000943
+504,sector,Other services,Severely adverse,2026-Q2,4.2,0.000965
+504,sector,Other services,Severely adverse,2026-Q3,4.333333,0.001009
+504,sector,Other services,Severely adverse,2026-Q4,4.45,0.00105
+504,sector,Other services,Severely adverse,2027-Q1,5.9,0.001721
+504,sector,Other services,Severely adverse,2027-Q2,7.2,0.002679
+504,sector,Other services,Severely adverse,2027-Q3,8.2,0.003763
+504,sector,Other services,Severely adverse,2027-Q4,9.0,0.004938
+504,sector,Other services,Severely adverse,2028-Q1,9.5,0.00585
+504,sector,Professional services,Baseline,2026-Q1,4.133333,0.000392
+504,sector,Professional services,Baseline,2026-Q2,4.2,0.000404
+504,sector,Professional services,Baseline,2026-Q3,4.333333,0.000428
+504,sector,Professional services,Baseline,2026-Q4,4.45,0.000451
+504,sector,Professional services,Baseline,2027-Q1,4.6,0.000482
+504,sector,Professional services,Baseline,2027-Q2,4.6,0.000482
+504,sector,Professional services,Baseline,2027-Q3,4.6,0.000482
+504,sector,Professional services,Baseline,2027-Q4,4.5,0.000461
+504,sector,Professional services,Baseline,2028-Q1,4.5,0.000461
+504,sector,Professional services,Severely adverse,2026-Q1,4.133333,0.000392
+504,sector,Professional services,Severely adverse,2026-Q2,4.2,0.000404
+504,sector,Professional services,Severely adverse,2026-Q3,4.333333,0.000428
+504,sector,Professional services,Severely adverse,2026-Q4,4.45,0.000451
+504,sector,Professional services,Severely adverse,2027-Q1,5.9,0.000854
+504,sector,Professional services,Severely adverse,2027-Q2,7.2,0.001515
+504,sector,Professional services,Severely adverse,2027-Q3,8.2,0.002354
+504,sector,Professional services,Severely adverse,2027-Q4,9.0,0.003347
+504,sector,Professional services,Severely adverse,2028-Q1,9.5,0.00417
+504,sector,Real estate & rental,Baseline,2026-Q1,4.133333,0.000877
+504,sector,Real estate & rental,Baseline,2026-Q2,4.2,0.000907
+504,sector,Real estate & rental,Baseline,2026-Q3,4.333333,0.00097
+504,sector,Real estate & rental,Baseline,2026-Q4,4.45,0.001029
+504,sector,Real estate & rental,Baseline,2027-Q1,4.6,0.00111
+504,sector,Real estate & rental,Baseline,2027-Q2,4.6,0.00111
+504,sector,Real estate & rental,Baseline,2027-Q3,4.6,0.00111
+504,sector,Real estate & rental,Baseline,2027-Q4,4.5,0.001055
+504,sector,Real estate & rental,Baseline,2028-Q1,4.5,0.001055
+504,sector,Real estate & rental,Severely adverse,2026-Q1,4.133333,0.000877
+504,sector,Real estate & rental,Severely adverse,2026-Q2,4.2,0.000907
+504,sector,Real estate & rental,Severely adverse,2026-Q3,4.333333,0.00097
+504,sector,Real estate & rental,Severely adverse,2026-Q4,4.45,0.001029
+504,sector,Real estate & rental,Severely adverse,2027-Q1,5.9,0.002134
+504,sector,Real estate & rental,Severely adverse,2027-Q2,7.2,0.004099
+504,sector,Real estate & rental,Severely adverse,2027-Q3,8.2,0.006766
+504,sector,Real estate & rental,Severely adverse,2027-Q4,9.0,0.010091
+504,sector,Real estate & rental,Severely adverse,2028-Q1,9.5,0.012944
+504,sector,Retail trade,Baseline,2026-Q1,4.133333,0.001232
+504,sector,Retail trade,Baseline,2026-Q2,4.2,0.001261
+504,sector,Retail trade,Baseline,2026-Q3,4.333333,0.00132
+504,sector,Retail trade,Baseline,2026-Q4,4.45,0.001374
+504,sector,Retail trade,Baseline,2027-Q1,4.6,0.001447
+504,sector,Retail trade,Baseline,2027-Q2,4.6,0.001447
+504,sector,Retail trade,Baseline,2027-Q3,4.6,0.001447
+504,sector,Retail trade,Baseline,2027-Q4,4.5,0.001398
+504,sector,Retail trade,Baseline,2028-Q1,4.5,0.001398
+504,sector,Retail trade,Severely adverse,2026-Q1,4.133333,0.001232
+504,sector,Retail trade,Severely adverse,2026-Q2,4.2,0.001261
+504,sector,Retail trade,Severely adverse,2026-Q3,4.333333,0.00132
+504,sector,Retail trade,Severely adverse,2026-Q4,4.45,0.001374
+504,sector,Retail trade,Severely adverse,2027-Q1,5.9,0.002262
+504,sector,Retail trade,Severely adverse,2027-Q2,7.2,0.003534
+504,sector,Retail trade,Severely adverse,2027-Q3,8.2,0.004979
+504,sector,Retail trade,Severely adverse,2027-Q4,9.0,0.006547
+504,sector,Retail trade,Severely adverse,2028-Q1,9.5,0.007767
+504,sector,Transportation,Baseline,2026-Q1,4.133333,0.00066
+504,sector,Transportation,Baseline,2026-Q2,4.2,0.000677
+504,sector,Transportation,Baseline,2026-Q3,4.333333,0.000712
+504,sector,Transportation,Baseline,2026-Q4,4.45,0.000745
+504,sector,Transportation,Baseline,2027-Q1,4.6,0.000789
+504,sector,Transportation,Baseline,2027-Q2,4.6,0.000789
+504,sector,Transportation,Baseline,2027-Q3,4.6,0.000789
+504,sector,Transportation,Baseline,2027-Q4,4.5,0.00076
+504,sector,Transportation,Baseline,2028-Q1,4.5,0.00076
+504,sector,Transportation,Severely adverse,2026-Q1,4.133333,0.00066
+504,sector,Transportation,Severely adverse,2026-Q2,4.2,0.000677
+504,sector,Transportation,Severely adverse,2026-Q3,4.333333,0.000712
+504,sector,Transportation,Severely adverse,2026-Q4,4.45,0.000745
+504,sector,Transportation,Severely adverse,2027-Q1,5.9,0.001301
+504,sector,Transportation,Severely adverse,2027-Q2,7.2,0.002144
+504,sector,Transportation,Severely adverse,2027-Q3,8.2,0.003148
+504,sector,Transportation,Severely adverse,2027-Q4,9.0,0.004278
+504,sector,Transportation,Severely adverse,2028-Q1,9.5,0.005181
+504,sector,Unknown,Baseline,2026-Q1,4.133333,0.001414
+504,sector,Unknown,Baseline,2026-Q2,4.2,0.001423
+504,sector,Unknown,Baseline,2026-Q3,4.333333,0.00144
+504,sector,Unknown,Baseline,2026-Q4,4.45,0.001455
+504,sector,Unknown,Baseline,2027-Q1,4.6,0.001474
+504,sector,Unknown,Baseline,2027-Q2,4.6,0.001474
+504,sector,Unknown,Baseline,2027-Q3,4.6,0.001474
+504,sector,Unknown,Baseline,2027-Q4,4.5,0.001461
+504,sector,Unknown,Baseline,2028-Q1,4.5,0.001461
+504,sector,Unknown,Severely adverse,2026-Q1,4.133333,0.001414
+504,sector,Unknown,Severely adverse,2026-Q2,4.2,0.001423
+504,sector,Unknown,Severely adverse,2026-Q3,4.333333,0.00144
+504,sector,Unknown,Severely adverse,2026-Q4,4.45,0.001455
+504,sector,Unknown,Severely adverse,2027-Q1,5.9,0.001655
+504,sector,Unknown,Severely adverse,2027-Q2,7.2,0.001858
+504,sector,Unknown,Severely adverse,2027-Q3,8.2,0.00203
+504,sector,Unknown,Severely adverse,2027-Q4,9.0,0.00218
+504,sector,Unknown,Severely adverse,2028-Q1,9.5,0.002279
+504,sector,Wholesale trade,Baseline,2026-Q1,4.133333,0.000587
+504,sector,Wholesale trade,Baseline,2026-Q2,4.2,0.000602
+504,sector,Wholesale trade,Baseline,2026-Q3,4.333333,0.000635
+504,sector,Wholesale trade,Baseline,2026-Q4,4.45,0.000665
+504,sector,Wholesale trade,Baseline,2027-Q1,4.6,0.000705
+504,sector,Wholesale trade,Baseline,2027-Q2,4.6,0.000705
+504,sector,Wholesale trade,Baseline,2027-Q3,4.6,0.000705
+504,sector,Wholesale trade,Baseline,2027-Q4,4.5,0.000678
+504,sector,Wholesale trade,Baseline,2028-Q1,4.5,0.000678
+504,sector,Wholesale trade,Severely adverse,2026-Q1,4.133333,0.000587
+504,sector,Wholesale trade,Severely adverse,2026-Q2,4.2,0.000602
+504,sector,Wholesale trade,Severely adverse,2026-Q3,4.333333,0.000635
+504,sector,Wholesale trade,Severely adverse,2026-Q4,4.45,0.000665
+504,sector,Wholesale trade,Severely adverse,2027-Q1,5.9,0.001179
+504,sector,Wholesale trade,Severely adverse,2027-Q2,7.2,0.001969
+504,sector,Wholesale trade,Severely adverse,2027-Q3,8.2,0.002922
+504,sector,Wholesale trade,Severely adverse,2027-Q4,9.0,0.004004
+504,sector,Wholesale trade,Severely adverse,2028-Q1,9.5,0.004875
+504,size_group,$150K-$1M,Baseline,2026-Q1,4.133333,0.001013
+504,size_group,$150K-$1M,Baseline,2026-Q2,4.2,0.001036
+504,size_group,$150K-$1M,Baseline,2026-Q3,4.333333,0.001083
+504,size_group,$150K-$1M,Baseline,2026-Q4,4.45,0.001127
+504,size_group,$150K-$1M,Baseline,2027-Q1,4.6,0.001185
+504,size_group,$150K-$1M,Baseline,2027-Q2,4.6,0.001185
+504,size_group,$150K-$1M,Baseline,2027-Q3,4.6,0.001185
+504,size_group,$150K-$1M,Baseline,2027-Q4,4.5,0.001146
+504,size_group,$150K-$1M,Baseline,2028-Q1,4.5,0.001146
+504,size_group,$150K-$1M,Severely adverse,2026-Q1,4.133333,0.001013
+504,size_group,$150K-$1M,Severely adverse,2026-Q2,4.2,0.001036
+504,size_group,$150K-$1M,Severely adverse,2026-Q3,4.333333,0.001083
+504,size_group,$150K-$1M,Severely adverse,2026-Q4,4.45,0.001127
+504,size_group,$150K-$1M,Severely adverse,2027-Q1,5.9,0.001837
+504,size_group,$150K-$1M,Severely adverse,2027-Q2,7.2,0.002847
+504,size_group,$150K-$1M,Severely adverse,2027-Q3,8.2,0.003986
+504,size_group,$150K-$1M,Severely adverse,2027-Q4,9.0,0.005216
+504,size_group,$150K-$1M,Severely adverse,2028-Q1,9.5,0.00617
+504,size_group,$1M and up,Baseline,2026-Q1,4.133333,0.000985
+504,size_group,$1M and up,Baseline,2026-Q2,4.2,0.001012
+504,size_group,$1M and up,Baseline,2026-Q3,4.333333,0.00107
+504,size_group,$1M and up,Baseline,2026-Q4,4.45,0.001123
+504,size_group,$1M and up,Baseline,2027-Q1,4.6,0.001195
+504,size_group,$1M and up,Baseline,2027-Q2,4.6,0.001195
+504,size_group,$1M and up,Baseline,2027-Q3,4.6,0.001195
+504,size_group,$1M and up,Baseline,2027-Q4,4.5,0.001147
+504,size_group,$1M and up,Baseline,2028-Q1,4.5,0.001147
+504,size_group,$1M and up,Severely adverse,2026-Q1,4.133333,0.000985
+504,size_group,$1M and up,Severely adverse,2026-Q2,4.2,0.001012
+504,size_group,$1M and up,Severely adverse,2026-Q3,4.333333,0.00107
+504,size_group,$1M and up,Severely adverse,2026-Q4,4.45,0.001123
+504,size_group,$1M and up,Severely adverse,2027-Q1,5.9,0.002048
+504,size_group,$1M and up,Severely adverse,2027-Q2,7.2,0.003507
+504,size_group,$1M and up,Severely adverse,2027-Q3,8.2,0.005302
+504,size_group,$1M and up,Severely adverse,2027-Q4,9.0,0.007374
+504,size_group,$1M and up,Severely adverse,2028-Q1,9.5,0.009059
+504,size_group,Under $150K,Baseline,2026-Q1,4.133333,0.000942
+504,size_group,Under $150K,Baseline,2026-Q2,4.2,0.000961
+504,size_group,Under $150K,Baseline,2026-Q3,4.333333,0.000999
+504,size_group,Under $150K,Baseline,2026-Q4,4.45,0.001034
+504,size_group,Under $150K,Baseline,2027-Q1,4.6,0.001081
+504,size_group,Under $150K,Baseline,2027-Q2,4.6,0.001081
+504,size_group,Under $150K,Baseline,2027-Q3,4.6,0.001081
+504,size_group,Under $150K,Baseline,2027-Q4,4.5,0.00105
+504,size_group,Under $150K,Baseline,2028-Q1,4.5,0.00105
+504,size_group,Under $150K,Severely adverse,2026-Q1,4.133333,0.000942
+504,size_group,Under $150K,Severely adverse,2026-Q2,4.2,0.000961
+504,size_group,Under $150K,Severely adverse,2026-Q3,4.333333,0.000999
+504,size_group,Under $150K,Severely adverse,2026-Q4,4.45,0.001034
+504,size_group,Under $150K,Severely adverse,2027-Q1,5.9,0.001587
+504,size_group,Under $150K,Severely adverse,2027-Q2,7.2,0.002328
+504,size_group,Under $150K,Severely adverse,2027-Q3,8.2,0.003126
+504,size_group,Under $150K,Severely adverse,2027-Q4,9.0,0.003956
+504,size_group,Under $150K,Severely adverse,2028-Q1,9.5,0.004584

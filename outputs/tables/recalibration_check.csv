@@ -1,0 +1,9 @@
+program,model,check_window,loans,actual_default_rate,predicted_before,predicted_after
+504,Champion (logistic),FY2014-2015,9901,0.0054,0.0197,0.0073
+504,Champion (logistic),FY2016-2021,34756,0.0022,0.0234,0.0084
+504,Challenger (LightGBM),FY2014-2015,9901,0.0054,0.0319,0.0072
+504,Challenger (LightGBM),FY2016-2021,34756,0.0022,0.0312,0.0068
+7(a),Champion (logistic),FY2014-2015,101331,0.0369,0.1109,0.0315
+7(a),Champion (logistic),FY2016-2021,294281,0.0374,0.1034,0.0298
+7(a),Challenger (LightGBM),FY2014-2015,101331,0.0369,0.1021,0.0317
+7(a),Challenger (LightGBM),FY2016-2021,294281,0.0374,0.0906,0.0292

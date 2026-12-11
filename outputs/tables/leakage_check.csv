@@ -1,0 +1,7 @@
+program,loan_status,whole_year_term,round_amount
+504,CHGOFF,1.0,1.0
+504,EXEMPT,1.0,1.0
+504,PIF,1.0,1.0
+7(a),CHGOFF,0.091,0.904
+7(a),EXEMPT,0.795,0.77
+7(a),PIF,0.845,0.857
