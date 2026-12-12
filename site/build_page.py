@@ -21,7 +21,7 @@ OUT = ROOT / "_site"
 TBL = ROOT / "outputs" / "tables"
 SITE_URL = "https://vaishnavshubh.github.io/sba-credit-model-review/"
 REPO = "https://github.com/vaishnavshubh/sba-credit-model-review"
-DASHBOARD_URL = ""   # Power BI has no free public link; set to a screenshots page or .pbix link when ready
+DASHBOARD_URL = "#dashboard"   # Power BI has no free public link; the page shows the report pages and links the .pbix
 OUT.mkdir(exist_ok=True)
 
 profile = json.loads((ROOT / "site" / "profile.json").read_text())
@@ -104,7 +104,7 @@ stations_html = "".join(
 
 nav = [("summary", "30 seconds"), ("problem", "Problem"), ("how", "How it works"), ("arch", "Architecture"),
        ("findings", "Findings"), ("model", "Model results"), ("explain", "Drivers"), ("stress", "Downturn"),
-       ("monitor", "Monitoring"), ("leader", "Decision"), ("impact", "Results"), ("learned", "Skills")]
+       ("monitor", "Monitoring"), ("leader", "Decision"), ("dashboard", "Dashboard"), ("impact", "Results"), ("learned", "Skills")]
 nav_html = "".join(f'<a href="#{a}">{b}</a>' for a, b in nav)
 
 phases = [
@@ -214,6 +214,15 @@ skills = ["Credit risk modeling", "Model validation", "Model risk management (SR
           "Google Cloud Shell", "GitHub Actions", "Executive memo writing"]
 skills_html = "".join(f"<span>{s}</span>" for s in skills)
 
+DASH_PAGES = [
+    ("page1-does-it-work.png", "1. Does it work?", "The model ranks risk (Gini 0.27 challenger vs 0.24 champion on newer loans), but predicts about 3x too many defaults in every risk decile."),
+    ("page2-where-does-it-fail.png", "2. Where does it fail?", "Predictions stop tracking reality after 2011, every segment is over-predicted, and the loan mix has drifted (PSI above 0.25)."),
+    ("page3-what-does-the-better-model-buy.png", "3. What does the better model buy?", "About $19M fewer charge-offs at an 80% approval rate, and $81M at 50%: complexity pays only when lending is selective."),
+    ("page4-what-happens-in-a-downturn.png", "4. What happens in a downturn?", "Losses per $1B of 7(a) rise from $24.6M to $39.0M under the Fed 2026 severely adverse scenario; Express is 6% of the book but 39% of the extra loss."),
+]
+dash_figs = "\n".join(
+    f' <figure class="fig"><a href="figures/powerbi/{f}"><img src="figures/powerbi/{f}" alt="Power BI page {t}" loading="lazy"></a>'
+    f'<figcaption><b>{t}</b> {c}</figcaption></figure>' for f, t, c in DASH_PAGES)
 dash_link = (f'<a href="{DASHBOARD_URL}">Power BI dashboard</a>' if DASHBOARD_URL else "Power BI dashboard (in progress)")
 who = (f'<b>{esc(profile["name"])}</b><a href="{profile["linkedin"]}">LinkedIn</a><a href="{profile["github"]}">GitHub</a>'
        f'<a href="{profile["portfolio"]}">Portfolio</a><a href="mailto:{profile["email"]}">{esc(profile["email"])}</a>')
@@ -272,6 +281,8 @@ page = f"""<!DOCTYPE html>
 {css}
 .fig{{border:1px solid var(--rule);border-radius:8px;background:#fff;padding:8px;margin:12px 0}}
 .fig img{{width:100%;height:auto;display:block}}
+.fig figcaption{{font-size:14px;color:#555960;padding:8px 4px 2px}}
+.fig figcaption b{{color:#121316;margin-right:6px}}
 .hi{{color:var(--rush);font-weight:700}}
 .tb p a{{color:var(--gold)}}
 {chart_css}
@@ -286,7 +297,7 @@ page = f"""<!DOCTYPE html>
     <div class="who">{who}</div>
     <h1>Credit Model Review: <span>should the bank approve this model?</span></h1>
     <p>A model team hands the credit committee two models that predict which small-business loans will default. I built them, then reviewed them the way a credit officer and a model validator would, on {total_loans:,} real SBA loans. Independent study, December 2026.</p>
-    <p><a href="{REPO}/blob/main/docs/model-review-memo.md">Read the one-page review memo &rarr;</a></p>
+    <p><a href="{REPO}/blob/main/docs/model-review-memo.md">Read the one-page review memo &rarr;</a> &nbsp; <a href="#dashboard">See the Power BI dashboard &rarr;</a></p>
    </div>
    <div class="facts">
     <h4>Key numbers</h4>
@@ -411,8 +422,15 @@ page = f"""<!DOCTYPE html>
  <p class="note" style="margin-top:14px">See the <a href="{REPO}/blob/main/docs/model-review-memo.md">review memo</a>, the <a href="{REPO}/blob/main/docs/methodology.md">methodology</a> and the <a href="{REPO}/blob/main/docs/dashboard-spec.md">dashboard spec</a>.</p>
 </div></section>
 
+<section class="sheet band" id="dashboard"><div class="wrap">
+ <div class="shead"><span class="sno">11</span><div><h2>The dashboard: four questions a credit officer asks</h2></div></div>
+ <p>I built the review into a four-page Power BI report that reads the BigQuery views directly. Each page answers one question, and every chart title states its finding. Slicers switch between 7(a) and 504, between time windows, and between ways of cutting the book.</p>
+{dash_figs}
+ <p class="note" style="margin-top:12px">Power BI has no free public link, so these are the report pages as exported. The <a href="{REPO}/blob/main/powerbi/sba-credit-model-review.pbix">.pbix file</a> opens in Power BI Desktop (it asks you to sign in to BigQuery to refresh).</p>
+</div></section>
+
 <section class="sheet band" id="impact"><div class="wrap">
- <div class="shead"><span class="sno">11</span><div><h2>Results: a clear decision, with the evidence behind it</h2></div></div>
+ <div class="shead"><span class="sno">12</span><div><h2>Results: a clear decision, with the evidence behind it</h2></div></div>
  <div class="big">
   <div><b>{total_loans / 1e6:.2f}M</b><span>loans tested, every outcome known</span></div>
   <div><b>5</b><span>conditions and a monitoring plan with triggers</span></div>
@@ -428,7 +446,7 @@ page = f"""<!DOCTYPE html>
 </div></section>
 
 <section class="sheet band" id="learned"><div class="wrap">
- <div class="shead"><span class="sno">12</span><div><h2>What I learned, and the skills this project shows</h2></div></div>
+ <div class="shead"><span class="sno">13</span><div><h2>What I learned, and the skills this project shows</h2></div></div>
  <div class="cols">
   <ul>
    <li><b>A great score is a warning sign.</b> An AUC of 0.96 on public loan data was too good to be true. One field, revised after charge-off, was carrying the answer.</li>
@@ -457,5 +475,8 @@ page = f"""<!DOCTYPE html>
 (OUT / "figures").mkdir(exist_ok=True)
 for fig in (ROOT / "outputs" / "figures").glob("*.png"):
     shutil.copy(fig, OUT / "figures" / fig.name)
+(OUT / "figures" / "powerbi").mkdir(exist_ok=True)
+for fig in (ROOT / "outputs" / "figures" / "powerbi").glob("*.png"):
+    shutil.copy(fig, OUT / "figures" / "powerbi" / fig.name)
 (OUT / ".nojekyll").write_text("")
 print("built", OUT / "index.html", len(page), "bytes")

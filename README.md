@@ -1,6 +1,6 @@
 # Should the Bank Approve This Small-Business Default Model?
 
-**📄 Case study: https://vaishnavshubh.github.io/sba-credit-model-review/** · **📊 Power BI dashboard: coming soon** · **📝 [Model review memo](docs/model-review-memo.md)**
+**📄 Case study: https://vaishnavshubh.github.io/sba-credit-model-review/** · **📊 [Power BI dashboard](#power-bi-dashboard)** · **📝 [Model review memo](docs/model-review-memo.md)**
 
 An independent, business-lens review of two credit models that predict which small-business loans will default. I built a simple model and a complex one the way a model team would, then reviewed them the way a credit officer and a model validator would: does it rank risk, are its numbers right, where does it break, and what happens in a recession? The answer is a one-page **approve / approve with conditions / reject** memo with a monitoring plan.
 
@@ -67,6 +67,22 @@ A model team hands the credit committee a prototype that rates small-business lo
 - **H2, true.** Both models think startups are no riskier than established firms, yet startups defaulted at 4.6% against 2.95%. For 504 loans the models stop working on recent vintages.
 - **The model is already drifting.** The score's stability index is 0.26 to 0.43, past the 0.25 review trigger, because the mix of loan programs changed and SBA changed its business-age form in 2018. A model retrained on post-2010 loans does better (Gini 0.36 vs 0.27), and adding the interest rate lifts it to 0.40.
 - **H3, true by product and size, not industry.** Express and sub-$150K loans carry about 40% of the extra stress loss each while holding 6% and 4% of the book. The hardest-hit industries lose roughly in proportion to their size.
+
+## Power BI dashboard
+
+A four-page Power BI report on the BigQuery views, one business question per page. Power BI has no free public link, so the pages are shown below; the report itself is [`powerbi/sba-credit-model-review.pbix`](powerbi/sba-credit-model-review.pbix) (opens in Power BI Desktop, which asks for a BigQuery sign-in to refresh).
+
+**1. Does it work?** The model ranks risk, but predicts about 3x too many defaults.
+![Power BI page 1: Does it work?](outputs/figures/powerbi/page1-does-it-work.png)
+
+**2. Where does it fail?** After 2011, in every segment, on a loan mix that has drifted.
+![Power BI page 2: Where does it fail?](outputs/figures/powerbi/page2-where-does-it-fail.png)
+
+**3. What does the better model buy?** About $19M fewer charge-offs at an 80% approval rate, more at stricter cut-offs.
+![Power BI page 3: What does the better model buy?](outputs/figures/powerbi/page3-what-does-the-better-model-buy.png)
+
+**4. What happens in a downturn?** Losses per $1B of 7(a) rise from $24.6M to $39.0M; Express is 6% of the book but 39% of the extra loss.
+![Power BI page 4: What happens in a downturn?](outputs/figures/powerbi/page4-what-happens-in-a-downturn.png)
 
 ## Caveats
 
