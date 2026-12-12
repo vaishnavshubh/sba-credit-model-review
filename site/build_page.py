@@ -274,6 +274,10 @@ page = f"""<!DOCTYPE html>
 <meta property="og:title" content="Should the bank approve this small-business default model?">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{SITE_URL}">
+<meta property="og:image" content="https://vaishnavshubh.github.io/images/thumbnails/sba-credit-model-review.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Credit model review case study by Shubh Vaishnav">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
